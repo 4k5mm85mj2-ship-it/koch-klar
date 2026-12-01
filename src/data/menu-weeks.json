@@ -30,7 +30,7 @@
       "label": "26. Dezember 2026 bis 1. Januar 2027"
     }
   ],
-  "generatedAt": "2026-11-30T13:35:47.694Z",
+  "generatedAt": "2026-12-01T20:59:33.444Z",
   "menus": {
     "2026-W47": {
       "week": "2026-W47",
@@ -66,8 +66,8 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W47",
@@ -2183,8 +2183,8 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W48",
@@ -4248,8 +4248,8 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -6380,8 +6380,8 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -6629,7 +6629,7 @@
           "dietGroup": "non-vegetarian",
           "time": "35 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R04_W37_DE_R59742-3main_high-ee9d77c4.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R04_W37_DE_R59742-3main_high-e9b543a3.jpg",
           "alt": "Foto des Gerichts Steak vom Weiderind mit Wurzelgemüse.",
           "intro": "dazu Chimichurri",
           "sourceUrl": "https://www.hellofresh.de/recipes/steak-vom-weiderind-mit-wurzelgemuse-6a9fdc6850d85bbd02ecbd78",
@@ -6669,7 +6669,7 @@
           "dietGroup": "non-vegetarian",
           "time": "20 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R56_W07_DE_R51560-4_Main_high-dcb952e2.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R56_W07_DE_R51560-4_Main_high-1be3f8b7.jpg",
           "alt": "Foto des Gerichts Tilapia auf Cannellini-Bohnen-Eintopf.",
           "intro": "mit Babyspinat und Chimichurri",
           "sourceUrl": "https://www.hellofresh.de/recipes/tilapia-auf-cannellini-bohnen-eintopf-6a9fdc70548a82de3e1aa94c",
@@ -6957,7 +6957,7 @@
           "dietGroup": "non-vegetarian",
           "time": "30 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R80_W23_DE_R56222-3_main_high-a8f7b543.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R80_W23_DE_R56222-3_main_high-78ea0384.jpg",
           "alt": "Foto des Gerichts BBQ Bowl mit Schweinelachssteak Tonkatsu Art.",
           "intro": "Zubereitung in Airfryer oder Pfanne",
           "sourceUrl": "https://www.hellofresh.de/recipes/bbq-bowl-mit-schweinelachssteak-tonkatsu-art-6a9fdc9a548a82de3e1aabbd",
@@ -8226,7 +8226,7 @@
           "dietGroup": "vegetarian",
           "time": "15 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R26_W15_DE_EXP18750-1_Main_high-043788d0.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R26_W15_DE_EXP18750-1_Main_high-ae36ad63.jpg",
           "alt": "Foto des Gerichts Miso-Butter-Spaghetti mit Portobello.",
           "intro": "und Kaiserschoten",
           "sourceUrl": "https://www.hellofresh.de/recipes/miso-butter-spaghetti-mit-portobello-6a9fde82d83fec55e3cce902",
@@ -8438,8 +8438,8 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -10489,8 +10489,8 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -12462,12 +12462,12 @@
           "label": "26. Dezember 2026 bis 1. Januar 2027"
         }
       ],
-      "importedAt": "30. November 2026",
-      "checkedAt": "2026-11-30T13:35:37.254Z",
+      "importedAt": "1. Dezember 2026",
+      "checkedAt": "2026-12-01T20:59:20.382Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
-      "totalRecipes": 97,
+      "totalRecipes": 100,
       "recipes": [
         {
           "id": "6a9fdcee50d85bbd02ecc998",
@@ -13489,6 +13489,26 @@
           ]
         },
         {
+          "id": "6a9fdde9548a82de3e1ac588",
+          "title": "Würstchen aus der Großen Halle",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R02_W53_GL_R56357-11_MT_main_high-10c04cbb.jpg",
+          "alt": "Foto des Gerichts Würstchen aus der Großen Halle.",
+          "intro": "mit Käse-Stampf, Brokkoli und Buschbohnen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/wurstchen-aus-der-grossen-halle-6a9fdde9548a82de3e1ac588",
+          "features": [
+            "Air Fryer Friendly",
+            "classic-plates",
+            "Family",
+            "nutri-score-c",
+            "regional-specialty",
+            "premium-dark-train"
+          ]
+        },
+        {
           "id": "6a9fddea50d85bbd02ecdcb2",
           "title": "Tacos mit mariniertem Hähnchengeschnetzeltem",
           "diet": "Nicht vegetarisch",
@@ -13650,15 +13670,15 @@
         },
         {
           "id": "6a9fded0d83fec55e3ccf00e",
-          "title": "Neues exklusives Rezept kommt bald",
+          "title": "Zauberhafte Pasteten",
           "diet": "Vegetarisch",
           "dietGroup": "vegetarian",
           "time": "30 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/In-App_DigitalRecipeReveal_1504x1003_DarkTrain_V2_DEAT-535b525d.png",
-          "alt": "Foto des Gerichts Neues exklusives Rezept kommt bald.",
-          "intro": "Ein bisschen Geduld. Das Warten lohnt sich.",
-          "sourceUrl": "https://www.hellofresh.de/recipes/neues-exklusives-rezept-kommt-bald-6a9fded0d83fec55e3ccf00e",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R01_W53_GL_R61020-3_MT_main_high-e15917dc.jpg",
+          "alt": "Foto des Gerichts Zauberhafte Pasteten.",
+          "intro": "mit Feta-Spinat-Füllung und Wintersalat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/zauberhafte-pasteten-6a9fded0d83fec55e3ccf00e",
           "features": [
             "Vegetarisch",
             "classic-plates",
@@ -14218,6 +14238,45 @@
             "pan-asian-plates",
             "High Protein",
             "classic-plates"
+          ]
+        },
+        {
+          "id": "6abf8e4fb9216c55eae4f717",
+          "title": "Muggel-Favorit: Friday Night Chippy Fish & Chips",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R01_BW39_SE_C60656-1_main_high-6ac9cc22.jpg",
+          "alt": "Foto des Gerichts Muggel-Favorit: Friday Night Chippy Fish & Chips.",
+          "intro": "dazu Currysauce und Krautsalat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/muggel-favorit-friday-night-chippy-fish-and-chips-6abf8e4fb9216c55eae4f717",
+          "features": [
+            "nutri-score-b",
+            "classic-euro-dishes",
+            "classic-plates",
+            "Family",
+            "Neu",
+            "premium-dark-train"
+          ]
+        },
+        {
+          "id": "6abf8e71b9216c55eae4f724",
+          "title": "Pot Pie aus der Großen Halle",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R61367-1_W53_AU_R61367-1_main_high-bc699be1.jpg",
+          "alt": "Foto des Gerichts Pot Pie aus der Großen Halle.",
+          "intro": "mit saftigem Rind und Austernpilzen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/pot-pie-aus-der-grossen-halle-6abf8e71b9216c55eae4f724",
+          "features": [
+            "nutri-score-b",
+            "classic-euro-dishes",
+            "Sheet Pan",
+            "Neu",
+            "premium-dark-train"
           ]
         },
         {
