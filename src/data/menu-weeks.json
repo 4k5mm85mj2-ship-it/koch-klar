@@ -28,9 +28,13 @@
     {
       "value": "2026-W53",
       "label": "26. Dezember 2026 bis 1. Januar 2027"
+    },
+    {
+      "value": "2027-W01",
+      "label": "2. Januar 2027 bis 8. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-01T20:59:33.444Z",
+  "generatedAt": "2026-12-03T02:11:27.653Z",
   "menus": {
     "2026-W47": {
       "week": "2026-W47",
@@ -64,10 +68,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W47",
@@ -2181,10 +2189,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W48",
@@ -4246,10 +4258,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -6378,10 +6394,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -7352,7 +7372,7 @@
           "dietGroup": "non-vegetarian",
           "time": "20 Minuten",
           "difficulty": "mittel",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R34_W45_DE_R4101-1_Main_-2high-36847b62.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R34_W45_DE_R4101-1_Main_-2R4101-13_high-9ad52259.jpg",
           "alt": "Foto des Gerichts Cremige Paccheri Pasta mit Krustenschinken.",
           "intro": "und Rosenkohl, getoppt mit Schnittlauch und Hartkäse",
           "sourceUrl": "https://www.hellofresh.de/recipes/cremige-paccheri-pasta-mit-krustenschinken-6a9fdd44d83fec55e3cccf6e",
@@ -8436,10 +8456,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -9707,9 +9731,9 @@
           "dietGroup": "non-vegetarian",
           "time": "25 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R1013_W51_NZ_R11110-7_Main_swap_tomato_wedges_edit_high-88006f18.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R104_W02_DE_R55936-9_main_high-c4ce785b.jpg",
           "alt": "Foto des Gerichts Hähnchenfilets mit Knoblauch-Kräuter-Pommes.",
-          "intro": "dazu bunter Salat mit Sellerie und Western Dressing",
+          "intro": "Zubereitung in Air-Fryer oder Ofen",
           "sourceUrl": "https://www.hellofresh.de/recipes/hahnchenfilets-mit-knoblauch-krauter-pommes-6a9fde95548a82de3e1ad230",
           "features": [
             "Air Fryer Friendly",
@@ -10487,10 +10511,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -12460,10 +12488,14 @@
         {
           "value": "2026-W53",
           "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "1. Dezember 2026",
-      "checkedAt": "2026-12-01T20:59:20.382Z",
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -14525,6 +14557,2113 @@
             "nutri-score-c",
             "regional-specialty",
             "festive-flavours"
+          ]
+        }
+      ]
+    },
+    "2027-W01": {
+      "week": "2027-W01",
+      "weekLabel": "2.–8. Januar 2027",
+      "weekSpokenLabel": "2. Januar 2027 bis 8. Januar 2027",
+      "availableWeeks": [
+        {
+          "value": "2026-W47",
+          "label": "14. November 2026 bis 20. November 2026"
+        },
+        {
+          "value": "2026-W48",
+          "label": "21. November 2026 bis 27. November 2026"
+        },
+        {
+          "value": "2026-W49",
+          "label": "28. November 2026 bis 4. Dezember 2026"
+        },
+        {
+          "value": "2026-W50",
+          "label": "5. Dezember 2026 bis 11. Dezember 2026"
+        },
+        {
+          "value": "2026-W51",
+          "label": "12. Dezember 2026 bis 18. Dezember 2026"
+        },
+        {
+          "value": "2026-W52",
+          "label": "19. Dezember 2026 bis 25. Dezember 2026"
+        },
+        {
+          "value": "2026-W53",
+          "label": "26. Dezember 2026 bis 1. Januar 2027"
+        },
+        {
+          "value": "2027-W01",
+          "label": "2. Januar 2027 bis 8. Januar 2027"
+        }
+      ],
+      "importedAt": "3. Dezember 2026",
+      "checkedAt": "2026-12-03T02:11:19.163Z",
+      "dataStatus": "live",
+      "sourceName": "HelloFresh Deutschland",
+      "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
+      "totalRecipes": 100,
+      "recipes": [
+        {
+          "id": "6ac4f27cb89f8537d5ab96d5",
+          "title": "BBQ Burritos mit Hackfleisch",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "10 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R11_W23_GL_L4529-44_main_high-9c3a250c.jpg",
+          "alt": "Foto des Gerichts BBQ Burritos mit Hackfleisch.",
+          "intro": "schwarzen Bohnen, Salat und Buttermilchdressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/bbq-burritos-mit-hackfleisch-6ac4f27cb89f8537d5ab96d5",
+          "features": [
+            "handhelds",
+            "High Protein",
+            "latin-american-faves",
+            "nutri-score-c",
+            "Extra schnell"
+          ]
+        },
+        {
+          "id": "6ac4f27e9df5191f3162ceba",
+          "title": "Teriyaki Stir-Fry mit Tofu und Brokkoli",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R23_W14_DE_EXP51244-3_RAN_HA_Main__Main_high-146f2a2f.jpg",
+          "alt": "Foto des Gerichts Teriyaki Stir-Fry mit Tofu und Brokkoli.",
+          "intro": "dazu Reis, Portobello und Sesamöl",
+          "sourceUrl": "https://www.hellofresh.de/recipes/teriyaki-stir-fry-mit-tofu-und-brokkoli-6ac4f27e9df5191f3162ceba",
+          "features": [
+            "nutri-score-a",
+            "Gesund genießen",
+            "High Protein",
+            "noodle-stir-fry",
+            "pan-asian-plates",
+            "Extra schnell",
+            "Kalorien im Blick",
+            "Vegan",
+            "Healthy",
+            "global-collab-recipe"
+          ]
+        },
+        {
+          "id": "6ac4f280b835e5174eb7318a",
+          "title": "Pasta mit Feta-Tomatensoße aus dem Ofen",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R22_W27_DE_R3956-2_Main_high-ec9587f8.jpg",
+          "alt": "Foto des Gerichts Pasta mit Feta-Tomatensoße aus dem Ofen.",
+          "intro": "dazu Rucola-Basilikum-Salat mit Pinienkernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/pasta-mit-feta-tomatensosse-aus-dem-ofen-6ac4f280b835e5174eb7318a",
+          "features": [
+            "Gesund genießen",
+            "Mediterran",
+            "nutri-score-c",
+            "pasta-noodles",
+            "10 Min. Vorbereitung",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f280b89f8537d5ab96f6",
+          "title": "Cashew-Curry-Pfanne mit Hähnchen",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R34_W42_DE_R4847-3_Main_high-9b3383a8.jpg",
+          "alt": "Foto des Gerichts Cashew-Curry-Pfanne mit Hähnchen.",
+          "intro": "dazu Porree-Reis",
+          "sourceUrl": "https://www.hellofresh.de/recipes/cashew-curry-pfanne-mit-hahnchen-6ac4f280b89f8537d5ab96f6",
+          "features": [
+            "Gesund genießen",
+            "Family",
+            "High Protein",
+            "noodle-stir-fry",
+            "nutri-score-b",
+            "Schnell",
+            "South/SoutheastAsian",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2819df5191f3162cecc",
+          "title": "Würzig-feurige Grillkäse-Tacos",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF220629_R11_W34_DE_HE4154-1_MB_Main_4_sliced-radish_edit_R1385-63_high-4137989b.jpg",
+          "alt": "Foto des Gerichts Würzig-feurige Grillkäse-Tacos.",
+          "intro": "mit karamellisierten Zwiebeln und Aioli",
+          "sourceUrl": "https://www.hellofresh.de/recipes/wurzig-feurige-grillkase-tacos-6ac4f2819df5191f3162cecc",
+          "features": [
+            "nutri-score-d",
+            "handhelds",
+            "latin-american-faves",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f282b835e5174eb731a5",
+          "title": "Udon mit Shimeji-Pilzen und Bacon-Topping",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R71_W48_DE_R60568-3_main_high-b774b3c5.jpg",
+          "alt": "Foto des Gerichts Udon mit Shimeji-Pilzen und Bacon-Topping.",
+          "intro": "in Erdnuss-Sriracha-Soße mit Koriander",
+          "sourceUrl": "https://www.hellofresh.de/recipes/udon-mit-shimeji-pilzen-und-bacon-topping-6ac4f282b835e5174eb731a5",
+          "features": [
+            "nutri-score-c",
+            "pan-asian-plates",
+            "Schnell",
+            "noodle-stir-fry"
+          ]
+        },
+        {
+          "id": "6ac4f282b835e5174eb731ae",
+          "title": "Keema Matar Curry mit Hähnchen",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R56_W13_DE_EXP51237-3_Main_high-f214b6ad.jpg",
+          "alt": "Foto des Gerichts Keema Matar Curry mit Hähnchen.",
+          "intro": "und buttrigem Naan",
+          "sourceUrl": "https://www.hellofresh.de/recipes/keema-matar-curry-mit-hahnchen-6ac4f282b835e5174eb731ae",
+          "features": [
+            "nutri-score-a",
+            "dinner-bowls",
+            "Gesund genießen",
+            "High Protein",
+            "South/SoutheastAsian",
+            "Extra schnell",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2849df5191f3162cee7",
+          "title": "Kartoffelklößchen mit Thüringer Bratwurst",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R34_W36_DE_R3669-1_Main_edit_high-dccfedd8.jpg",
+          "alt": "Foto des Gerichts Kartoffelklößchen mit Thüringer Bratwurst.",
+          "intro": "deftigem Sauerkraut und Zwiebel-Soße",
+          "sourceUrl": "https://www.hellofresh.de/recipes/kartoffelklosschen-mit-thuringer-bratwurst-6ac4f2849df5191f3162cee7",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f2869df5191f3162ceff",
+          "title": "Rinderhüftsteak mit Pflaumenketchup",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R04_W01_DE_R3511-8_main_high-dc133412.jpg",
+          "alt": "Foto des Gerichts Rinderhüftsteak mit Pflaumenketchup.",
+          "intro": "dazu Kartoffelspalten und grüner Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/rinderhuftsteak-mit-pflaumenketchup-6ac4f2869df5191f3162ceff",
+          "features": [
+            "Family",
+            "ballaststoffreich",
+            "High Protein",
+            "Kalorien im Blick",
+            "nutri-score-b",
+            "classic-plates",
+            "Healthy",
+            "latin-american-faves"
+          ]
+        },
+        {
+          "id": "6ac4f291b89f8537d5ab97e3",
+          "title": "Nigerianischer Jollof-Reis",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R18_W22_DE_R4898-4_Main_high-ea955e65.jpg",
+          "alt": "Foto des Gerichts Nigerianischer Jollof-Reis.",
+          "intro": "mit geröstetem Blumenkohl und Kräuterjogurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/nigerianischer-jollof-reis-6ac4f291b89f8537d5ab97e3",
+          "features": [
+            "dinner-bowls",
+            "Gesund genießen",
+            "nutri-score-b",
+            "Taste of Middle East",
+            "Kalorien im Blick",
+            "Vegetarisch",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f295b89f8537d5ab984f",
+          "title": "Seehecht-Pannfisch und Bratkartoffeln vom Blech",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R05_W25_DE_R4577-3_main_carrot-salad_edit_high-541be68b.jpg",
+          "alt": "Foto des Gerichts Seehecht-Pannfisch und Bratkartoffeln vom Blech.",
+          "intro": "dazu Muskat-Senf-Soße und Karottensalat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/seehecht-pannfisch-und-bratkartoffeln-vom-blech-6ac4f295b89f8537d5ab984f",
+          "features": [
+            "nutri-score-b",
+            "classic-plates",
+            "Gesund genießen",
+            "Family",
+            "High Protein",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f2989df5191f3162d08b",
+          "title": "One Pot: Pastasalat mit Kräuter-Dressing",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF210317_R29_W19_DE_EXP3357-1_MB_Main_edit_edit_high-5ab61b45.jpg",
+          "alt": "Foto des Gerichts One Pot: Pastasalat mit Kräuter-Dressing.",
+          "intro": "Rucola, Radieschen und gezupftem Mozzarella",
+          "sourceUrl": "https://www.hellofresh.de/recipes/one-pot-pastasalat-mit-krauter-dressing-6ac4f2989df5191f3162d08b",
+          "features": [
+            "nutri-score-c",
+            "One-Pot-Gericht",
+            "Mediterran",
+            "pasta-noodles",
+            "Schnell",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f298b835e5174eb73361",
+          "title": "Gnocchi in Bio-Rindfleisch-Bolognese",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R15_W42_DE_EXP18498-9_Main_GC_high-70136710.jpg",
+          "alt": "Foto des Gerichts Gnocchi in Bio-Rindfleisch-Bolognese.",
+          "intro": "mit vorgeschnittenem Karotten-Lauch-Mix und Basilikum",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gnocchi-in-bio-rindfleisch-bolognese-6ac4f298b835e5174eb73361",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "Mediterran",
+            "organic",
+            "pasta-noodles",
+            "Extra schnell",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f298b89f8537d5ab987c",
+          "title": "Rauchiger Schweinefilet-Eintopf mit Butterbohnen",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R66_W01_DE_R61918-4_main_high-b7c14db2.jpg",
+          "alt": "Foto des Gerichts Rauchiger Schweinefilet-Eintopf mit Butterbohnen.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/rauchiger-schweinefilet-eintopf-mit-butterbohnen-6ac4f298b89f8537d5ab987c",
+          "features": [
+            "nutri-score-b",
+            "soup-stew",
+            "ballaststoffreich",
+            "High Protein",
+            "Low Carb",
+            "Kalorien im Blick",
+            "10 Min. Vorbereitung",
+            "One-Pot-Gericht",
+            "Healthy",
+            "North American",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f299b835e5174eb73373",
+          "title": "Gebackener Seelachs auf Cajun-Bohnenpfanne",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R65_W01_DE_R62052-3_main_high-cdb60180.jpg",
+          "alt": "Foto des Gerichts Gebackener Seelachs auf Cajun-Bohnenpfanne.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gebackener-seelachs-auf-cajun-bohnenpfanne-6ac4f299b835e5174eb73373",
+          "features": [
+            "nutri-score-b",
+            "High Protein",
+            "Low Carb",
+            "Kalorien im Blick",
+            "ballaststoffreich",
+            "Healthy",
+            "soup-stew",
+            "latin-american-faves",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f29a9df5191f3162d0a6",
+          "title": "Süßkartoffel-Kokos-Eintopf mit schwarzen Bohnen",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "schwierig",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R25_W06_DE_R1255-33_Main_-2high-9b78dbca.jpg",
+          "alt": "Foto des Gerichts Süßkartoffel-Kokos-Eintopf mit schwarzen Bohnen.",
+          "intro": "dazu Chili-Pfannkuchen und Avocado",
+          "sourceUrl": "https://www.hellofresh.de/recipes/susskartoffel-kokos-eintopf-mit-schwarzen-bohnen-6ac4f29a9df5191f3162d0a6",
+          "features": [
+            "ballaststoffreich",
+            "nutri-score-b",
+            "soup-stew",
+            "Vegan",
+            "world-flavors",
+            "season-winter"
+          ]
+        },
+        {
+          "id": "6ac4f29ab89f8537d5ab9882",
+          "title": "Feines Bio-Rumpsteak mit Kartoffelgratin",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R11_W41_DE_VP38672-27_main_high-a673f969.jpg",
+          "alt": "Foto des Gerichts Feines Bio-Rumpsteak mit Kartoffelgratin.",
+          "intro": "dazu Knoblauch-Brokkoli und Demi-glace",
+          "sourceUrl": "https://www.hellofresh.de/recipes/feines-bio-rumpsteak-mit-kartoffelgratin-6ac4f29ab89f8537d5ab9882",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "North American",
+            "nutri-score-b",
+            "Healthy",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f2a0b89f8537d5ab98e5",
+          "title": "Japanische Udon Tantanmen Style mit Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R24_BW38_SE_P46088-1_Main_high-64918d7b.jpg",
+          "alt": "Foto des Gerichts Japanische Udon Tantanmen Style mit Weiderind.",
+          "intro": "dazu Pak Choi und Kaiserschoten",
+          "sourceUrl": "https://www.hellofresh.de/recipes/japanische-udon-tantanmen-style-mit-weiderind-6ac4f2a0b89f8537d5ab98e5",
+          "features": [
+            "High Protein",
+            "nutri-score-c",
+            "pan-asian-plates",
+            "noodle-stir-fry",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f2a5b89f8537d5ab9957",
+          "title": "Brokkoli-Bohnen-Suppe mit veganen Filetstücken",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R09_W47_DE_R60455-3_main_high-8dc6ca43.jpg",
+          "alt": "Foto des Gerichts Brokkoli-Bohnen-Suppe mit veganen Filetstücken.",
+          "intro": "dazu Mandel-Knoblauch-Öl",
+          "sourceUrl": "https://www.hellofresh.de/recipes/brokkoli-bohnen-suppe-mit-veganen-filetstucken-6ac4f2a5b89f8537d5ab9957",
+          "features": [
+            "nutri-score-a",
+            "High Protein",
+            "Kalorien im Blick",
+            "Low Carb",
+            "Schnell",
+            "soup-stew",
+            "ballaststoffreich",
+            "Vegetarisch",
+            "Healthy",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f2a6b835e5174eb73421",
+          "title": "Speckknödel auf warmem Krautsalat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R04_W37_GL_R59901-1_MT_main_high-efe745eb.jpg",
+          "alt": "Foto des Gerichts Speckknödel auf warmem Krautsalat.",
+          "intro": "mit frischen Kräutern",
+          "sourceUrl": "https://www.hellofresh.de/recipes/speckknodel-auf-warmem-krautsalat-6ac4f2a6b835e5174eb73421",
+          "features": [
+            "Family",
+            "classic-plates",
+            "classic-euro-dishes",
+            "nutri-score-c"
+          ]
+        },
+        {
+          "id": "6ac4f2acb835e5174eb73479",
+          "title": "Miso Burger mit Shiitake-Beef und Sesam-Gurken",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R71_W47_DE_R4401-9_main_high-730f0566.jpg",
+          "alt": "Foto des Gerichts Miso Burger mit Shiitake-Beef und Sesam-Gurken.",
+          "intro": "dazu knusprige Kartoffelspalten",
+          "sourceUrl": "https://www.hellofresh.de/recipes/miso-burger-mit-shiitake-beef-und-sesam-gurken-6ac4f2acb835e5174eb73479",
+          "features": [
+            "nutri-score-c",
+            "pan-asian-plates",
+            "handhelds"
+          ]
+        },
+        {
+          "id": "6ac4f2ad9df5191f3162d15a",
+          "title": "Ravenclaw-Hähnchenbrustfilet",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R03_W41_BNL_R60709-1_main_high-63e05ca3.jpg",
+          "alt": "Foto des Gerichts Ravenclaw-Hähnchenbrustfilet.",
+          "intro": "mit Blauschimmelkäse, dazu süßer Apfel",
+          "sourceUrl": "https://www.hellofresh.de/recipes/ravenclaw-hahnchenbrustfilet-6ac4f2ad9df5191f3162d15a",
+          "features": [
+            "nutri-score-b",
+            "classic-euro-dishes",
+            "classic-plates",
+            "High Protein",
+            "Healthy",
+            "Neu",
+            "premium-dark-train"
+          ]
+        },
+        {
+          "id": "6ac4f2aeb89f8537d5ab9a41",
+          "title": "Große Portion Hähnchenbrust und würziger Quinoa",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R67_W01_DE_R62403-3_step6_high-a05a8d5e.jpg",
+          "alt": "Foto des Gerichts Große Portion Hähnchenbrust und würziger Quinoa.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/grosse-portion-hahnchenbrust-und-wurziger-quinoa-6ac4f2aeb89f8537d5ab9a41",
+          "features": [
+            "dinner-bowls",
+            "Taste of Middle East",
+            "Kalorien im Blick",
+            "High Protein",
+            "nutri-score-a",
+            "Healthy",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2aeb89f8537d5ab9a4a",
+          "title": "One Pot: Linsen-Dal mit Fischfilet & Babyspinat",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R21_W05_DE_R51535-TM-4_RAN_TD_Main_-2_Main_high-1095d145.jpg",
+          "alt": "Foto des Gerichts One Pot: Linsen-Dal mit Fischfilet & Babyspinat.",
+          "intro": "dazu frischer Joghurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/one-pot-linsen-dal-mit-fischfilet-and-babyspinat-6ac4f2aeb89f8537d5ab9a4a",
+          "features": [
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "Curries",
+            "South/SoutheastAsian",
+            "Kalorien im Blick",
+            "One-Pot-Gericht",
+            "nutri-score-c",
+            "dinner-bowls",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2b19df5191f3162d1a2",
+          "title": "Gefüllte Girasoli mit Büffelmozzarella",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R10_W17_DE_PM33249-14_Main_high-620d8ab8.jpg",
+          "alt": "Foto des Gerichts Gefüllte Girasoli mit Büffelmozzarella.",
+          "intro": "in roter Spinat-Sahne-Soße mit Rucola-Topping",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gefullte-girasoli-mit-buffelmozzarella-6ac4f2b19df5191f3162d1a2",
+          "features": [
+            "nutri-score-d",
+            "Family",
+            "Mediterran",
+            "pasta-noodles",
+            "Extra schnell",
+            "Vegetarisch",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f2b1b835e5174eb734ca",
+          "title": "Salat Wrap Cheeseburger mit Hack vom Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R55_W01_DE_R58346-6_main_high-08e03587.jpg",
+          "alt": "Foto des Gerichts Salat Wrap Cheeseburger mit Hack vom Weiderind.",
+          "intro": "Gesünder als das Original",
+          "sourceUrl": "https://www.hellofresh.de/recipes/salat-wrap-cheeseburger-mit-hack-vom-weiderind-6ac4f2b1b835e5174eb734ca",
+          "features": [
+            "nutri-score-c",
+            "handhelds",
+            "North American",
+            "Kalorien im Blick",
+            "High Protein"
+          ]
+        },
+        {
+          "id": "6ac4f2b2b89f8537d5ab9a65",
+          "title": "Entenconfit mit Rotweinsoße und Rosenkohl",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R95_W45_DE_VP60790-3_main_high-f4750d13.jpg",
+          "alt": "Foto des Gerichts Entenconfit mit Rotweinsoße und Rosenkohl.",
+          "intro": "dazu Kartoffelstampf",
+          "sourceUrl": "https://www.hellofresh.de/recipes/entenconfit-mit-rotweinsosse-und-rosenkohl-6ac4f2b2b89f8537d5ab9a65",
+          "features": [
+            "classic-plates",
+            "Family",
+            "nutri-score-b",
+            "High Protein",
+            "Healthy",
+            "regional-specialty",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f2b3b89f8537d5ab9a80",
+          "title": "Hähnchen-Chana-Masala mit Blumenkohlreis",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R74_W01_DE_R62370-1_main_high-2cbf6635.jpg",
+          "alt": "Foto des Gerichts Hähnchen-Chana-Masala mit Blumenkohlreis.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchen-chana-masala-mit-blumenkohlreis-6ac4f2b3b89f8537d5ab9a80",
+          "features": [
+            "High Protein",
+            "nutri-score-a",
+            "dinner-bowls",
+            "South/SoutheastAsian",
+            "Kalorien im Blick",
+            "ballaststoffreich",
+            "Healthy",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2bab89f8537d5ab9b2e",
+          "title": "Tacos mit mariniertem Hähnchengeschnetzeltem",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R03_W21_DE_EXP2558-20_Mainhigh-2bbdee0d.jpg",
+          "alt": "Foto des Gerichts Tacos mit mariniertem Hähnchengeschnetzeltem.",
+          "intro": "Feta, Gemüse und Kräuterjoghurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/tacos-mit-mariniertem-hahnchengeschnetzeltem-6ac4f2bab89f8537d5ab9b2e",
+          "features": [
+            "nutri-score-b",
+            "Gesund genießen",
+            "handhelds",
+            "High Protein",
+            "Mediterran",
+            "Extra schnell",
+            "Ruckzuck",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2bbb835e5174eb73572",
+          "title": "One Pot: Zitronen-Risotto mit Hähnchen",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R26_W20_DE_R4381-13_Main_high-53920440.jpg",
+          "alt": "Foto des Gerichts One Pot: Zitronen-Risotto mit Hähnchen.",
+          "intro": "Rucola und Tomatenwürfel",
+          "sourceUrl": "https://www.hellofresh.de/recipes/one-pot-zitronen-risotto-mit-hahnchen-6ac4f2bbb835e5174eb73572",
+          "features": [
+            "nutri-score-b",
+            "Gesund genießen",
+            "One-Pot-Gericht",
+            "Family",
+            "High Protein",
+            "Mediterran",
+            "pasta-noodles",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2be9df5191f3162d2cb",
+          "title": "Karibische Hähnchenbrust mit Ananassalat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R74_W34_DE_R53626-2main_high-a28cb3c2.jpg",
+          "alt": "Foto des Gerichts Karibische Hähnchenbrust mit Ananassalat.",
+          "intro": "auf Kokosreis mit Koriander",
+          "sourceUrl": "https://www.hellofresh.de/recipes/karibische-hahnchenbrust-mit-ananassalat-6ac4f2be9df5191f3162d2cb",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "High Protein",
+            "Kalorien im Blick",
+            "world-flavors"
+          ]
+        },
+        {
+          "id": "6ac4f2c4b835e5174eb735f0",
+          "title": "Brokkoli-Kartoffel-Suppe mit Pinienkernen",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF201113_R12_W01_DE_R3118-1_MB_main_high-d436b1d0.jpg",
+          "alt": "Foto des Gerichts Brokkoli-Kartoffel-Suppe mit Pinienkernen.",
+          "intro": "und käsigem Knoblauch-Ciabatta",
+          "sourceUrl": "https://www.hellofresh.de/recipes/brokkoli-kartoffel-suppe-mit-pinienkernen-6ac4f2c4b835e5174eb735f0",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "Mediterran",
+            "soup-stew",
+            "Vegetarisch",
+            "season-winter"
+          ]
+        },
+        {
+          "id": "6ac4f2c5b89f8537d5ab9bcd",
+          "title": "Sellerie-Apfel-Suppe mit Räuchertofu & Nüssen",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R86_W01_DE_R62592-4_main_high-6206d0c0.jpg",
+          "alt": "Foto des Gerichts Sellerie-Apfel-Suppe mit Räuchertofu & Nüssen.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/sellerie-apfel-suppe-mit-rauchertofu-and-nussen-6ac4f2c5b89f8537d5ab9bcd",
+          "features": [
+            "nutri-score-b",
+            "Vegetarisch",
+            "High Protein",
+            "soup-stew",
+            "regional-specialty",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2c8b89f8537d5ab9c3f",
+          "title": "Fischblech mit Kichererbsen & Blumenkohl",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R73_W01_DE_EXP62608-3_main_high-b10c95d6.jpg",
+          "alt": "Foto des Gerichts Fischblech mit Kichererbsen & Blumenkohl.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/fischblech-mit-kichererbsen-and-blumenkohl-6ac4f2c8b89f8537d5ab9c3f",
+          "features": [
+            "10 Min. Vorbereitung",
+            "classic-euro-dishes",
+            "High Protein",
+            "Kalorien im Blick",
+            "nutri-score-a",
+            "ballaststoffreich",
+            "Healthy",
+            "Sheet Pan",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2c9b835e5174eb7364a",
+          "title": "Sesam-Garnelen auf buntem Stir-Fry-Gemüse",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R63_W53_DE_R49377-3_main_high-80e9830a.jpg",
+          "alt": "Foto des Gerichts Sesam-Garnelen auf buntem Stir-Fry-Gemüse.",
+          "intro": "dazu Limetten-Reis",
+          "sourceUrl": "https://www.hellofresh.de/recipes/sesam-garnelen-auf-buntem-stir-fry-gemuse-6ac4f2c9b835e5174eb7364a",
+          "features": [
+            "High Protein",
+            "noodle-stir-fry",
+            "nutri-score-c",
+            "pan-asian-plates",
+            "Schnell",
+            "Kalorien im Blick"
+          ]
+        },
+        {
+          "id": "6ac4f2cb9df5191f3162d319",
+          "title": "Omas Klassiker: Hühnerfrikassee",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R49_W35_DE_R3196-4_Main_9_high-a9bf4782.jpg",
+          "alt": "Foto des Gerichts Omas Klassiker: Hühnerfrikassee.",
+          "intro": "mit Kohlrabi, Karotten und Champignons",
+          "sourceUrl": "https://www.hellofresh.de/recipes/omas-klassiker-huhnerfrikassee-6ac4f2cb9df5191f3162d319",
+          "features": [
+            "nutri-score-a",
+            "Gesund genießen",
+            "Family",
+            "High Protein",
+            "noodle-stir-fry",
+            "regional-specialty",
+            "Kalorien im Blick",
+            "Omas Klassiker",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2cbb89f8537d5ab9c87",
+          "title": "Schupfnudeln in Portobello-Rahmsoße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R29_W01_DE_EXP4451-6_MAINhigh-17e97e1a.jpg",
+          "alt": "Foto des Gerichts Schupfnudeln in Portobello-Rahmsoße.",
+          "intro": "mit Frühlingszwiebeln und Sonnenblumenkernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/schupfnudeln-in-portobello-rahmsosse-6ac4f2cbb89f8537d5ab9c87",
+          "features": [
+            "nutri-score-c",
+            "pasta-noodles",
+            "regional-specialty",
+            "Extra schnell",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f2d0b835e5174eb736a4",
+          "title": "Gryffindor-Hähnchen-Parmigiana mit Fettuccine",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R03_W01_AU_FAM1974-76_main_high-eb1501bf.jpg",
+          "alt": "Foto des Gerichts Gryffindor-Hähnchen-Parmigiana mit Fettuccine.",
+          "intro": "in fruchtiger Tomatensauce",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gryffindor-hahnchen-parmigiana-mit-fettuccine-6ac4f2d0b835e5174eb736a4",
+          "features": [
+            "nutri-score-b",
+            "High Protein",
+            "Family",
+            "Mediterran",
+            "pasta-noodles",
+            "Healthy",
+            "premium-dark-train"
+          ]
+        },
+        {
+          "id": "6ac4f2d3b89f8537d5ab9d20",
+          "title": "Schnitzel Hawaii mit Kartoffelwedges",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R02_W38_GL_R59895-2_MT_main_high-2b9d2646.jpg",
+          "alt": "Foto des Gerichts Schnitzel Hawaii mit Kartoffelwedges.",
+          "intro": "dazu Karotten-Ananas-Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/schnitzel-hawaii-mit-kartoffelwedges-6ac4f2d3b89f8537d5ab9d20",
+          "features": [
+            "classic-plates",
+            "Family",
+            "High Protein",
+            "nutri-score-a",
+            "Healthy",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f2d79df5191f3162d410",
+          "title": "Fischfilet in Teriyakisoße mit scharfem Brokkoli",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R05_W14_DE_R2902-24_Main_1_high-c16b87ec.jpg",
+          "alt": "Foto des Gerichts Fischfilet in Teriyakisoße mit scharfem Brokkoli.",
+          "intro": "dazu Limettenreis, getoppt mit Cashewkernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/fischfilet-in-teriyakisosse-mit-scharfem-brokkoli-6ac4f2d79df5191f3162d410",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "nutri-score-b",
+            "pan-asian-plates",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2dab835e5174eb73700",
+          "title": "One Pot: Paccheri in Pesto-Creme-Soße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R60_W39_DE_EXP3493-48main_high-c596211a.jpg",
+          "alt": "Foto des Gerichts One Pot: Paccheri in Pesto-Creme-Soße.",
+          "intro": "mit Babyspinat, Karotte und Basilikum",
+          "sourceUrl": "https://www.hellofresh.de/recipes/one-pot-paccheri-in-pesto-creme-sosse-6ac4f2dab835e5174eb73700",
+          "features": [
+            "nutri-score-c",
+            "One-Pot-Gericht",
+            "Family",
+            "Mediterran",
+            "pasta-noodles",
+            "Extra schnell",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f2ddb89f8537d5ab9de9",
+          "title": "Hummus-Bowl mit Sesamaubergine",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R32_W32_DE_R3253-17_Main_edit2_high-da72e4b0.jpg",
+          "alt": "Foto des Gerichts Hummus-Bowl mit Sesamaubergine.",
+          "intro": "und Dukkah-Linsen, dazu Fladenbrot",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hummus-bowl-mit-sesamaubergine-6ac4f2ddb89f8537d5ab9de9",
+          "features": [
+            "dinner-bowls",
+            "nutri-score-b",
+            "Taste of Middle East",
+            "Vegan"
+          ]
+        },
+        {
+          "id": "6ac4f2de9df5191f3162d458",
+          "title": "Schweinelachssteak in Wildpreiselbeer-Soße",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R38_W06_DE_R27594-4_Main_high-e89a78fc.jpg",
+          "alt": "Foto des Gerichts Schweinelachssteak in Wildpreiselbeer-Soße.",
+          "intro": "mit Champignons und roten Salz-Kartoffeln",
+          "sourceUrl": "https://www.hellofresh.de/recipes/schweinelachssteak-in-wildpreiselbeer-sosse-6ac4f2de9df5191f3162d458",
+          "features": [
+            "nutri-score-b",
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "regional-specialty",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2deb89f8537d5ab9e0d",
+          "title": "Fischfilet in Mango-Sahne-Soße",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R83_W01_DE_R59397-17_Main_high_main_edited_high-7eb66e1a.jpg",
+          "alt": "Foto des Gerichts Fischfilet in Mango-Sahne-Soße.",
+          "intro": "mit Butter-Reis und Brokkoli",
+          "sourceUrl": "https://www.hellofresh.de/recipes/fischfilet-in-mango-sahne-sosse-6ac4f2deb89f8537d5ab9e0d",
+          "features": [
+            "Family",
+            "nutri-score-c",
+            "classic-plates",
+            "Schnell",
+            "High Protein",
+            "regional-specialty",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2e09df5191f3162d473",
+          "title": "Linsensalat mit Räuchertofu, Orange & Harissa",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R69_W01_DE_R62611-4_main_high-5848775d.jpg",
+          "alt": "Foto des Gerichts Linsensalat mit Räuchertofu, Orange & Harissa.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/linsensalat-mit-rauchertofu-orange-and-harissa-6ac4f2e09df5191f3162d473",
+          "features": [
+            "Vegetarisch",
+            "dinner-bowls",
+            "Taste of Middle East",
+            "High Protein",
+            "ballaststoffreich",
+            "Kalorien im Blick",
+            "nutri-score-a",
+            "Healthy",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2e79df5191f3162d4e9",
+          "title": "Melted Cheese Bacon Burger mit Weiderinderhack",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R10_W35_DE_PM4653-1_Mai_high-98046cce.jpg",
+          "alt": "Foto des Gerichts Melted Cheese Bacon Burger mit Weiderinderhack.",
+          "intro": "dazu loaded Fries und Karotten-Slaw",
+          "sourceUrl": "https://www.hellofresh.de/recipes/melted-cheese-bacon-burger-mit-weiderinderhack-6ac4f2e79df5191f3162d4e9",
+          "features": [
+            "nutri-score-d",
+            "handhelds",
+            "North American",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f2e7b835e5174eb7382e",
+          "title": "Pilz-Tarte mit Speck und Porree",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R29_W43_DE_EXP4782-4_Main_high-4347fdc0.jpg",
+          "alt": "Foto des Gerichts Pilz-Tarte mit Speck und Porree.",
+          "intro": "dazu Feldsalat mit süßer Senf Vinaigrette",
+          "sourceUrl": "https://www.hellofresh.de/recipes/pilz-tarte-mit-speck-und-porree-6ac4f2e7b835e5174eb7382e",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "Family",
+            "10 Min. Vorbereitung",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f2e8b89f8537d5ab9ef7",
+          "title": "Hähnchenbrust mit Zwiebel-Chutney-Haube",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R22_W45_DE_R30317-1_Main_high-e2b7bc69.jpg",
+          "alt": "Foto des Gerichts Hähnchenbrust mit Zwiebel-Chutney-Haube.",
+          "intro": "dazu Apfel-Bohnen-Gemüse und Kartoffeln",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchenbrust-mit-zwiebel-chutney-haube-6ac4f2e8b89f8537d5ab9ef7",
+          "features": [
+            "classic-euro-dishes",
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "nutri-score-a",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2e9b835e5174eb73864",
+          "title": "Hüftsteak vom Weiderind mit Rote Beete-Salat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R68_W01_DE_R49386-7_main_high_main_edited_high-9ce04052.jpg",
+          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Rote Beete-Salat.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-rote-beete-salat-6ac4f2e9b835e5174eb73864",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "ballaststoffreich",
+            "High Protein",
+            "Low Carb",
+            "nutri-score-a",
+            "Taste of Middle East",
+            "Healthy",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2ebb835e5174eb7389a",
+          "title": "Sweet & sticky Tofu mit Erdnüssen",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R07_W35_NL_R22569-1_Main_R_high-27b428ed.jpg",
+          "alt": "Foto des Gerichts Sweet & sticky Tofu mit Erdnüssen.",
+          "intro": "auf gelbem Reis, dazu Brokkoli",
+          "sourceUrl": "https://www.hellofresh.de/recipes/sweet-and-sticky-tofu-mit-erdnussen-6ac4f2ebb835e5174eb7389a",
+          "features": [
+            "Gesund genießen",
+            "High Protein",
+            "nutri-score-b",
+            "Vegetarisch",
+            "noodle-stir-fry",
+            "South/SoutheastAsian"
+          ]
+        },
+        {
+          "id": "6ac4f2f0b89f8537d5ab9f7b",
+          "title": "Nürnberger-Eintopf mit Bohnen und Porree",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R66_W40_DE_EXP55990-3_main_high-0d77c60b.jpg",
+          "alt": "Foto des Gerichts Nürnberger-Eintopf mit Bohnen und Porree.",
+          "intro": "dazu Käse und Fladenbrot",
+          "sourceUrl": "https://www.hellofresh.de/recipes/nurnberger-eintopf-mit-bohnen-und-porree-6ac4f2f0b89f8537d5ab9f7b",
+          "features": [
+            "classic-euro-dishes",
+            "nutri-score-b",
+            "soup-stew",
+            "Extra schnell",
+            "One-Pot-Gericht"
+          ]
+        },
+        {
+          "id": "6ac4f2f3b89f8537d5ab9fdb",
+          "title": "Monster-Hot-Dog mit Rostbratwurst",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R04_W43_GL_R47046-1_MT_main_edit_high-117eafbe.jpg",
+          "alt": "Foto des Gerichts Monster-Hot-Dog mit Rostbratwurst.",
+          "intro": "salatiger Zunge und Kartoffelzähnen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/monster-hot-dog-mit-rostbratwurst-6ac4f2f3b89f8537d5ab9fdb",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "North American",
+            "Kids Favorite"
+          ]
+        },
+        {
+          "id": "6ac4f2f6b835e5174eb7396f",
+          "title": "Hähnchenstreifen auf griechischem Salat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R38_W37_DE_R1127-24_Main__4high-7222d61d.jpg",
+          "alt": "Foto des Gerichts Hähnchenstreifen auf griechischem Salat.",
+          "intro": "mit Feta und Kräuter-Croûtons",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchenstreifen-auf-griechischem-salat-6ac4f2f6b835e5174eb7396f",
+          "features": [
+            "nutri-score-b",
+            "dinner-bowls",
+            "Gesund genießen",
+            "Family",
+            "High Protein",
+            "Low Carb",
+            "Mediterran",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2fbb89f8537d5aba050",
+          "title": "Schinken-Käse-Gratin mit Conchiglie",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF210618_R26_W33_DE_EXP3074-6_MB_Main_high-afda7f19.jpg",
+          "alt": "Foto des Gerichts Schinken-Käse-Gratin mit Conchiglie.",
+          "intro": "Champignons, Porree und Kürbiskernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/schinken-kase-gratin-mit-conchiglie-6ac4f2fbb89f8537d5aba050",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "High Protein",
+            "10 Min. Vorbereitung",
+            "regional-specialty",
+            "one-pan"
+          ]
+        },
+        {
+          "id": "6ac4f2fc9df5191f3162d606",
+          "title": "Hirschsteak mit Frankfurter Grüner Soße",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R70401_W01_DE_PM4428-SP-2-14_main_high-423c3977.jpg",
+          "alt": "Foto des Gerichts Hirschsteak mit Frankfurter Grüner Soße.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hirschsteak-mit-frankfurter-gruner-sosse-6ac4f2fc9df5191f3162d606",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "nutri-score-b",
+            "regional-specialty",
+            "Healthy",
+            "Merchan-surcharge",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f2fcb89f8537d5aba0bf",
+          "title": "Reis-Bowl mit marinierten Schweinefiletstreifen",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "schwierig",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF221006_R23_W48_DE_R4017-1_KB_Main_3_high-9c55818d.jpg",
+          "alt": "Foto des Gerichts Reis-Bowl mit marinierten Schweinefiletstreifen.",
+          "intro": "dazu Brokkoli und Gurkensalat mit Sojadressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/reis-bowl-mit-marinierten-schweinefiletstreifen-6ac4f2fcb89f8537d5aba0bf",
+          "features": [
+            "nutri-score-a",
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "pan-asian-plates",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2fdb89f8537d5aba0da",
+          "title": "Frische Linguine mit Röst-Blumenkohl",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R04_W06_DE_R35294-2_Main_high-cbe07b00.jpg",
+          "alt": "Foto des Gerichts Frische Linguine mit Röst-Blumenkohl.",
+          "intro": "in scharfer Harissa-Tomatensoße mit Basilikum",
+          "sourceUrl": "https://www.hellofresh.de/recipes/frische-linguine-mit-rost-blumenkohl-6ac4f2fdb89f8537d5aba0da",
+          "features": [
+            "Gesund genießen",
+            "ballaststoffreich",
+            "Mediterran",
+            "nutri-score-a",
+            "pasta-noodles",
+            "Kalorien im Blick",
+            "Vegan",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2feb835e5174eb739ff",
+          "title": "Limetten-Honig-Hähnchen auf Eisbergsalat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R19_W01_DE_EXP62021-3_main_high-adba3991.jpg",
+          "alt": "Foto des Gerichts Limetten-Honig-Hähnchen auf Eisbergsalat.",
+          "intro": "mit schwarzen Bohnen und Erdnuss-Dressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/limetten-honig-hahnchen-auf-eisbergsalat-6ac4f2feb835e5174eb739ff",
+          "features": [
+            "nutri-score-a",
+            "High Protein",
+            "Kalorien im Blick",
+            "Extra schnell",
+            "world-flavors",
+            "dinner-bowls",
+            "ballaststoffreich",
+            "Healthy",
+            "Neu"
+          ]
+        },
+        {
+          "id": "6ac4f302b89f8537d5aba107",
+          "title": "Schnitzel Cordon bleu an Ofengemüse",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R41_W34_DE_PM20609-20main_high-fbf5ed36.jpg",
+          "alt": "Foto des Gerichts Schnitzel Cordon bleu an Ofengemüse.",
+          "intro": "Tomaten-Aioli und Knusperkartoffeln",
+          "sourceUrl": "https://www.hellofresh.de/recipes/schnitzel-cordon-bleu-an-ofengemuse-6ac4f302b89f8537d5aba107",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "High Protein",
+            "regional-specialty",
+            "one-pan",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f3059df5191f3162d69c",
+          "title": "Flammkuchen mit Bacon und Honig",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R27_W42_DE_IDM2231-21_main_high-f803aa8f.jpg",
+          "alt": "Foto des Gerichts Flammkuchen mit Bacon und Honig.",
+          "intro": "dazu frischer grüner Salat mit Kürbiskernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/flammkuchen-mit-bacon-und-honig-6ac4f3059df5191f3162d69c",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "Family",
+            "regional-specialty",
+            "10 Min. Vorbereitung"
+          ]
+        },
+        {
+          "id": "6ac4f305b835e5174eb73a80",
+          "title": "Skandinavischer Lachsteller",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R35_W47_DE_R58133-3_main_high-8320af9a.jpg",
+          "alt": "Foto des Gerichts Skandinavischer Lachsteller.",
+          "intro": "mit Dill-Kartoffeln und Apfel-Beete-Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/skandinavischer-lachsteller-6ac4f305b835e5174eb73a80",
+          "features": [
+            "High Protein",
+            "classic-euro-dishes",
+            "classic-plates",
+            "nutri-score-b"
+          ]
+        },
+        {
+          "id": "6ac4f308b835e5174eb73ab7",
+          "title": "Slytherin-Hähnchenbrustfilet mit Knoblauch",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R01_W01_AU_R62462-2_main_high-52220f48.jpg",
+          "alt": "Foto des Gerichts Slytherin-Hähnchenbrustfilet mit Knoblauch.",
+          "intro": "dazu Jalapeño-Salsa und Kartoffelstampf",
+          "sourceUrl": "https://www.hellofresh.de/recipes/slytherin-hahnchenbrustfilet-mit-knoblauch-6ac4f308b835e5174eb73ab7",
+          "features": [
+            "nutri-score-b",
+            "classic-plates",
+            "Kalorien im Blick",
+            "classic-euro-dishes",
+            "High Protein",
+            "Healthy",
+            "Neu",
+            "premium-dark-train"
+          ]
+        },
+        {
+          "id": "6ac4f309b835e5174eb73abd",
+          "title": "Cajun-Style Pasta mit karamellisiertem Bacon",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R05_W16_DE_R3923-3_Main_-8high-72f78501.jpg",
+          "alt": "Foto des Gerichts Cajun-Style Pasta mit karamellisiertem Bacon.",
+          "intro": "und gebackenen Kirschtomaten",
+          "sourceUrl": "https://www.hellofresh.de/recipes/cajun-style-pasta-mit-karamellisiertem-bacon-6ac4f309b835e5174eb73abd",
+          "features": [
+            "ballaststoffreich",
+            "North American",
+            "nutri-score-c",
+            "pasta-noodles"
+          ]
+        },
+        {
+          "id": "6ac4f30ab89f8537d5aba1cd",
+          "title": "Lasagne mit Hackfleisch vom Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/R41_W18_DE_PM20596-1_Main_edit_high-fdbb2b83.jpg",
+          "alt": "Foto des Gerichts Lasagne mit Hackfleisch vom Weiderind.",
+          "intro": "Aubergine, Karotten und Mozzarellatopping",
+          "sourceUrl": "https://www.hellofresh.de/recipes/lasagne-mit-hackfleisch-vom-weiderind-6ac4f30ab89f8537d5aba1cd",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "Mediterran",
+            "one-pan",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f30c9df5191f3162d6f9",
+          "title": "Cajun-Garnelen auf Cannellinibohnen-Salat",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R38_W25_DE_R30315-6_Main_high-d697afd9.jpg",
+          "alt": "Foto des Gerichts Cajun-Garnelen auf Cannellinibohnen-Salat.",
+          "intro": "mit Mais und Kräuter-Dressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/cajun-garnelen-auf-cannellinibohnen-salat-6ac4f30c9df5191f3162d6f9",
+          "features": [
+            "dinner-bowls",
+            "Gesund genießen",
+            "ballaststoffreich",
+            "High Protein",
+            "Low Carb",
+            "North American",
+            "nutri-score-b",
+            "Schnell",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f30cb89f8537d5aba1e8",
+          "title": "Aubergine nach Art „Parmigiana“",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF211104_R11_W52_DE_HE3745-1_KB_Main_high-69b0892e.jpg",
+          "alt": "Foto des Gerichts Aubergine nach Art „Parmigiana“.",
+          "intro": "mit Rosmarinkartoffeln und Zucchini",
+          "sourceUrl": "https://www.hellofresh.de/recipes/aubergine-nach-art-parmigiana-6ac4f30cb89f8537d5aba1e8",
+          "features": [
+            "classic-plates",
+            "Mediterran",
+            "nutri-score-c",
+            "10 Min. Vorbereitung",
+            "Kalorien im Blick",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f30db89f8537d5aba203",
+          "title": "Asia-Hähnchensalat mit knackigem Gemüse",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R231_W36_FR_QFR19216-33_Main_sliced-radish_edit_high-30d36c15.jpg",
+          "alt": "Foto des Gerichts Asia-Hähnchensalat mit knackigem Gemüse.",
+          "intro": "dazu Sesam-Dressing und Erdnüsse",
+          "sourceUrl": "https://www.hellofresh.de/recipes/asia-hahnchensalat-mit-knackigem-gemuse-6ac4f30db89f8537d5aba203",
+          "features": [
+            "nutri-score-b",
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "Extra schnell",
+            "Kalorien im Blick",
+            "pan-asian-plates",
+            "dinner-bowls",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f30fb835e5174eb73adf",
+          "title": "Knuspriger Pangasius mit Ofenkartoffeln",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R58_W21_DE_R56273-2_main_high-c5651a6e.jpg",
+          "alt": "Foto des Gerichts Knuspriger Pangasius mit Ofenkartoffeln.",
+          "intro": "Zubereitung in Air-Fryer oder Pfanne",
+          "sourceUrl": "https://www.hellofresh.de/recipes/knuspriger-pangasius-mit-ofenkartoffeln-6ac4f30fb835e5174eb73adf",
+          "features": [
+            "Air Fryer Friendly",
+            "Kalorien im Blick",
+            "High Protein",
+            "nutri-score-a",
+            "classic-plates",
+            "classic-euro-dishes",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f313b835e5174eb73afa",
+          "title": "Bio-Schweinefleisch mit Pistazien-Gremolata",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R40_W21_DE_PM46721-4_main_high-752ed9c6.jpg",
+          "alt": "Foto des Gerichts Bio-Schweinefleisch mit Pistazien-Gremolata.",
+          "intro": "dazu fruchtiger Apfel-Linsen-Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/bio-schweinefleisch-mit-pistazien-gremolata-6ac4f313b835e5174eb73afa",
+          "features": [
+            "classic-euro-dishes",
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "nutri-score-a",
+            "organic",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f316b835e5174eb73b4b",
+          "title": "Chicken Döner Pasta",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R73_W23_DE_R57499-2_main_high-862958a5.jpg",
+          "alt": "Foto des Gerichts Chicken Döner Pasta.",
+          "intro": "mit Kräuter-Knoblauch-Dressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/chicken-doner-pasta-6ac4f316b835e5174eb73b4b",
+          "features": [
+            "nutri-score-c",
+            "pasta-noodles",
+            "Schnell",
+            "High Protein",
+            "Family",
+            "Healthy",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f317b835e5174eb73b81",
+          "title": "Omas Klassiker: Königsberger Klopse",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R49_W39_DE_R2054-TM-15_Main_F2_high-bde1a4f0.jpg",
+          "alt": "Foto des Gerichts Omas Klassiker: Königsberger Klopse.",
+          "intro": "mit Kapern-Sahnesoße und Gurkensalat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/omas-klassiker-konigsberger-klopse-6ac4f317b835e5174eb73b81",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "Family",
+            "regional-specialty",
+            "Omas Klassiker"
+          ]
+        },
+        {
+          "id": "6ac4f319b835e5174eb73b9c",
+          "title": "Teriyaki-Hähnchen mit Sesam",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R51_W29_DE_L19877-49main_high-cf0469e9.jpg",
+          "alt": "Foto des Gerichts Teriyaki-Hähnchen mit Sesam.",
+          "intro": "Zucchini und Paprika, dazu Reis",
+          "sourceUrl": "https://www.hellofresh.de/recipes/teriyaki-hahnchen-mit-sesam-6ac4f319b835e5174eb73b9c",
+          "features": [
+            "nutri-score-b",
+            "Gesund genießen",
+            "High Protein",
+            "noodle-stir-fry",
+            "pan-asian-plates",
+            "Extra schnell",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f31c9df5191f3162d804",
+          "title": "Hufflepuff Shepherd’s Pie mit saftigem Rind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R02_W01_AU_PM4664-16_main_high-46d55c0d.jpg",
+          "alt": "Foto des Gerichts Hufflepuff Shepherd’s Pie mit saftigem Rind.",
+          "intro": "an buttrigem Käse-Kartoffelstampf",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hufflepuff-shepherds-pie-mit-saftigem-rind-6ac4f31c9df5191f3162d804",
+          "features": [
+            "classic-euro-dishes",
+            "Family",
+            "High Protein",
+            "nutri-score-c",
+            "one-pan",
+            "premium-dark-train"
+          ]
+        },
+        {
+          "id": "6ac4f31d9df5191f3162d81f",
+          "title": "BBQ Fisch-Päckchen mit Grillkartoffeln",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "55 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF210628_R04_W34_DE_R3468-1_MB_Main_carrot-salad-dill_edit_R3468-25_high-2712e086.jpg",
+          "alt": "Foto des Gerichts BBQ Fisch-Päckchen mit Grillkartoffeln.",
+          "intro": "dazu Karottensalat in cremigem Honig-Senf-Dressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/bbq-fisch-packchen-mit-grillkartoffeln-6ac4f31d9df5191f3162d81f",
+          "features": [
+            "nutri-score-b",
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "regional-specialty",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f31fb835e5174eb73c24",
+          "title": "Mini-Maultaschen in Käse-Sahne-Soße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R12_W40_DE_R2674-22_main_high-0e9b1c51.jpg",
+          "alt": "Foto des Gerichts Mini-Maultaschen in Käse-Sahne-Soße.",
+          "intro": "mit Brokkoli und Kürbiskernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/mini-maultaschen-in-kase-sahne-sosse-6ac4f31fb835e5174eb73c24",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "High Protein",
+            "regional-specialty",
+            "Vegetarisch",
+            "pasta-noodles"
+          ]
+        },
+        {
+          "id": "6ac4f320b89f8537d5aba332",
+          "title": "Tartelettes Tonno mit Karotten-Dill-Salat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF220405_R30_W22_DE_EXP3471-5_MB_Main_carrot_edit_high-6b621ed2.jpg",
+          "alt": "Foto des Gerichts Tartelettes Tonno mit Karotten-Dill-Salat.",
+          "intro": "eingelegten roten Zwiebeln und Hartkäse",
+          "sourceUrl": "https://www.hellofresh.de/recipes/tartelettes-tonno-mit-karotten-dill-salat-6ac4f320b89f8537d5aba332",
+          "features": [
+            "nutri-score-c",
+            "classic-euro-dishes",
+            "classic-plates",
+            "10 Min. Vorbereitung"
+          ]
+        },
+        {
+          "id": "6ac4f324b835e5174eb73c75",
+          "title": "Mediterraner Perlencouscoussalat mit Avocado",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R23_W33_DE_EXP23493-1_MAIN_high-77ccaf18.jpg",
+          "alt": "Foto des Gerichts Mediterraner Perlencouscoussalat mit Avocado.",
+          "intro": "dazu Feta, Kirschtomaten und Kräuterdressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/mediterraner-perlencouscoussalat-mit-avocado-6ac4f324b835e5174eb73c75",
+          "features": [
+            "dinner-bowls",
+            "Mediterran",
+            "nutri-score-b",
+            "Extra schnell",
+            "Kalorien im Blick",
+            "Vegetarisch",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f329b835e5174eb73cea",
+          "title": "Hirschsteak mit pochierter Birne und Rosenkohl",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "schwierig",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R31_W45_DE_PM3161-14_Main_high-bd76fa37.jpg",
+          "alt": "Foto des Gerichts Hirschsteak mit pochierter Birne und Rosenkohl.",
+          "intro": "dazu Preiselbeermarmelade und Pilzrahmsoße",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hirschsteak-mit-pochierter-birne-und-rosenkohl-6ac4f329b835e5174eb73cea",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "nutri-score-b",
+            "regional-specialty",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f32db835e5174eb73d5c",
+          "title": "Griechisches Souvlaki-Steak vom Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R61_W01_DE_R38221-31_main_high-d3215aa4.jpg",
+          "alt": "Foto des Gerichts Griechisches Souvlaki-Steak vom Weiderind.",
+          "intro": "auf Bulgur, dazu Rote Beete-Salat und Aioli-Joghurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/griechisches-souvlaki-steak-vom-weiderind-6ac4f32db835e5174eb73d5c",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Mediterran",
+            "nutri-score-a",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f3309df5191f3162d8e5",
+          "title": "Gebratene Spätzle mit Bacon und Spitzkohl",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF220322_R13_W20_DE_R1037-27_MB_Main_high-e033b581.jpg",
+          "alt": "Foto des Gerichts Gebratene Spätzle mit Bacon und Spitzkohl.",
+          "intro": "dazu würziger Cheddar und Schnittlauch",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gebratene-spatzle-mit-bacon-und-spitzkohl-6ac4f3309df5191f3162d8e5",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "regional-specialty",
+            "Omas Klassiker",
+            "pasta-noodles"
+          ]
+        },
+        {
+          "id": "6ac4f334b89f8537d5aba45b",
+          "title": "Ricotta-Spinat-Tortellini in cremiger Soße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R08_BW18_SE_C23010-1_Mainhigh-8c68fa8b.jpg",
+          "alt": "Foto des Gerichts Ricotta-Spinat-Tortellini in cremiger Soße.",
+          "intro": "mit Kirschtomaten und Babyspinat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/ricotta-spinat-tortellini-in-cremiger-sosse-6ac4f334b89f8537d5aba45b",
+          "features": [
+            "Extra schnell",
+            "Family",
+            "nutri-score-b",
+            "pasta-noodles",
+            "Mediterran",
+            "Vegetarisch"
+          ]
+        },
+        {
+          "id": "6ac4f335b89f8537d5aba494",
+          "title": "Mediterrane Bowl mit Hähnchen & Grana Padano",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R59_W01_DE_R59773-9_main_high-d6649a36.jpg",
+          "alt": "Foto des Gerichts Mediterrane Bowl mit Hähnchen & Grana Padano.",
+          "intro": "dazu Rote Beete, Mandeln und Bulgur",
+          "sourceUrl": "https://www.hellofresh.de/recipes/mediterrane-bowl-mit-hahnchen-and-grana-padano-6ac4f335b89f8537d5aba494",
+          "features": [
+            "dinner-bowls",
+            "Mediterran",
+            "High Protein",
+            "nutri-score-a",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f33bb89f8537d5aba4fd",
+          "title": "Hähnchensalat mit Kichererbsen & Taco-Chips",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R22_W29_DE_L19852-3main_high-81159e59.jpg",
+          "alt": "Foto des Gerichts Hähnchensalat mit Kichererbsen & Taco-Chips.",
+          "intro": "in Joghurt-Kräuter-Dressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchensalat-mit-kichererbsen-and-taco-chips-6ac4f33bb89f8537d5aba4fd",
+          "features": [
+            "nutri-score-b",
+            "High Protein",
+            "Extra schnell",
+            "dinner-bowls",
+            "Healthy",
+            "North American"
+          ]
+        },
+        {
+          "id": "6ac4f33cb89f8537d5aba50f",
+          "title": "Japanisches Hähnchen Katsu mit cremigem Coleslaw",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R203_W40_FR_QFR21159-59_Main_high-456c34c4.jpg",
+          "alt": "Foto des Gerichts Japanisches Hähnchen Katsu mit cremigem Coleslaw.",
+          "intro": "dazu Sesam-Jasminreis und Mayo-Dip",
+          "sourceUrl": "https://www.hellofresh.de/recipes/japanisches-hahnchen-katsu-mit-cremigem-coleslaw-6ac4f33cb89f8537d5aba50f",
+          "features": [
+            "nutri-score-b",
+            "pan-asian-plates",
+            "High Protein",
+            "classic-plates"
+          ]
+        },
+        {
+          "id": "6ac4f3459df5191f3162da7a",
+          "title": "Harissa-Fischfilet mit Cannellini-Gurken-Salat",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R72_W01_DE_EXP34678-33_main_high-b9b14dd6.jpg",
+          "alt": "Foto des Gerichts Harissa-Fischfilet mit Cannellini-Gurken-Salat.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/harissa-fischfilet-mit-cannellini-gurken-salat-6ac4f3459df5191f3162da7a",
+          "features": [
+            "Gesund genießen",
+            "nutri-score-b",
+            "Kalorien im Blick",
+            "Taste of Middle East",
+            "dinner-bowls",
+            "High Protein",
+            "Extra schnell",
+            "Healthy",
+            "healthy-kickstart"
+          ]
+        },
+        {
+          "id": "6ac4f346b89f8537d5aba5a3",
+          "title": "Penne nach Lasagne Art mit Weiderinderhack",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R19_BW49_SE_C50476-1_Main_-3high-32a63e9d.jpg",
+          "alt": "Foto des Gerichts Penne nach Lasagne Art mit Weiderinderhack.",
+          "intro": "frischem Basilikum und Hartkäse",
+          "sourceUrl": "https://www.hellofresh.de/recipes/penne-nach-lasagne-art-mit-weiderinderhack-6ac4f346b89f8537d5aba5a3",
+          "features": [
+            "pasta-noodles",
+            "Extra schnell",
+            "nutri-score-c",
+            "Mediterran",
+            "High Protein"
+          ]
+        },
+        {
+          "id": "6ac4f3479df5191f3162daa7",
+          "title": "Knuspriger Kohlrabi-Porree-Flammkuchen",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R100_W46_DE_FAM1579-3_main_high-3ce1258d.jpg",
+          "alt": "Foto des Gerichts Knuspriger Kohlrabi-Porree-Flammkuchen.",
+          "intro": "dazu Salat mit Cranberrys und Kürbiskernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/knuspriger-kohlrabi-porree-flammkuchen-6ac4f3479df5191f3162daa7",
+          "features": [
+            "Family",
+            "Vegetarisch",
+            "10 Min. Vorbereitung",
+            "nutri-score-c",
+            "classic-plates",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f348b89f8537d5aba5d9",
+          "title": "Portobello Elsässer Art mit Bacon und Kartoffeln",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R80_W01_DE_R62762-3_main_high-f5a24317.jpg",
+          "alt": "Foto des Gerichts Portobello Elsässer Art mit Bacon und Kartoffeln.",
+          "intro": "Zubereitung in Airfryer oder Pfanne",
+          "sourceUrl": "https://www.hellofresh.de/recipes/portobello-elsasser-art-mit-bacon-und-kartoffeln-6ac4f348b89f8537d5aba5d9",
+          "features": [
+            "Kalorien im Blick",
+            "Air Fryer Friendly",
+            "classic-euro-dishes",
+            "classic-plates",
+            "nutri-score-c",
+            "Healthy",
+            "Neu"
+          ]
+        },
+        {
+          "id": "6ac4f34ab835e5174eb73ea3",
+          "title": "Kalter Udon-Salat mit Hähnchen-Hack",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R70_W38_DE_R59904-3main_high-dc038565.jpg",
+          "alt": "Foto des Gerichts Kalter Udon-Salat mit Hähnchen-Hack.",
+          "intro": "Erdnusssoße und frischer Gurke",
+          "sourceUrl": "https://www.hellofresh.de/recipes/kalter-udon-salat-mit-hahnchen-hack-6ac4f34ab835e5174eb73ea3",
+          "features": [
+            "Mal was anderes",
+            "pan-asian-plates",
+            "nutri-score-b",
+            "High Protein",
+            "Healthy",
+            "noodle-stir-fry"
+          ]
+        },
+        {
+          "id": "6ac4f34cb835e5174eb73ed0",
+          "title": "Entenbrust mit Hoisin-Glasur",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R96_W41_DE_PM50099-4_main_edit_high-cd5d85cd.jpg",
+          "alt": "Foto des Gerichts Entenbrust mit Hoisin-Glasur.",
+          "intro": "dazu Bimi Brokkoli und eingelegte Radieschen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/entenbrust-mit-hoisin-glasur-6ac4f34cb835e5174eb73ed0",
+          "features": [
+            "nutri-score-b",
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "pan-asian-plates",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f4649df5191f3162ece8",
+          "title": "Veggie Moussaka mit Linsen & Aubergine",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R30_W32_DE_EXP3214-14_Main_6_high-d52c8585.jpg",
+          "alt": "Foto des Gerichts Veggie Moussaka mit Linsen & Aubergine.",
+          "intro": "dazu frischer Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/veggie-moussaka-mit-linsen-and-aubergine-6ac4f4649df5191f3162ece8",
+          "features": [
+            "Gesund genießen",
+            "Mediterran",
+            "10 Min. Vorbereitung",
+            "Kalorien im Blick",
+            "Vegetarisch",
+            "nutri-score-c",
+            "one-pan",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f4819df5191f3162eef4",
+          "title": "Cajun-Miesmuscheln in Kokos-Limettensud",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R81_W01_DE_R61745-5_main_high-3d01d198.jpg",
+          "alt": "Foto des Gerichts Cajun-Miesmuscheln in Kokos-Limettensud.",
+          "intro": "dazu Süßkartoffelpommes und Brokkoli",
+          "sourceUrl": "https://www.hellofresh.de/recipes/cajun-miesmuscheln-in-kokos-limettensud-6ac4f4819df5191f3162eef4",
+          "features": [
+            "nutri-score-b",
+            "dinner-bowls",
+            "world-flavors",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f4829df5191f3162eefa",
+          "title": "Putengeschnetzeltes Zürcher Art",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R02_W35_GL_R59400-1_MT_main_high-b7e11b9d.jpg",
+          "alt": "Foto des Gerichts Putengeschnetzeltes Zürcher Art.",
+          "intro": "mit selbstgemachten Röstis",
+          "sourceUrl": "https://www.hellofresh.de/recipes/putengeschnetzeltes-zurcher-art-6ac4f4829df5191f3162eefa",
+          "features": [
+            "classic-plates",
+            "nutri-score-d",
+            "Family",
+            "regional-specialty"
+          ]
+        },
+        {
+          "id": "6ac4f4949df5191f3162efc3",
+          "title": "Lachs à la Viennoise",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R11_W30_DE_VP38668-2_Mainhigh-9b91f993.jpg",
+          "alt": "Foto des Gerichts Lachs à la Viennoise.",
+          "intro": "mit getrüffeltem Kartoffelstampf und Sauce Ravigote",
+          "sourceUrl": "https://www.hellofresh.de/recipes/lachs-a-la-viennoise-6ac4f4949df5191f3162efc3",
+          "features": [
+            "nutri-score-c",
+            "classic-euro-dishes",
+            "classic-plates",
+            "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f499b89f8537d5abbe7f",
+          "title": "Fattoush Hähnchen Brotsalat mit Tomate",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R34_W46_DE_R4480-1_Mainhigh-88b62227.jpg",
+          "alt": "Foto des Gerichts Fattoush Hähnchen Brotsalat mit Tomate.",
+          "intro": "Radieschen und Joghurt-Kräuter-Dressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/fattoush-hahnchen-brotsalat-mit-tomate-6ac4f499b89f8537d5abbe7f",
+          "features": [
+            "nutri-score-b",
+            "dinner-bowls",
+            "Gesund genießen",
+            "Family",
+            "High Protein",
+            "Taste of Middle East",
+            "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6ae0beb8447dd9a85ddaee97",
+          "title": "Schnitzel „Jäger Art“",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF200721_R05_W38_DE_FAM2487-4_KB_Main_OH_high-9859c8e2.jpg",
+          "alt": "Foto des Gerichts Schnitzel „Jäger Art“.",
+          "intro": "mit Blechkartoffeln und Pilzrahm",
+          "sourceUrl": "https://www.hellofresh.de/recipes/schnitzel-jager-art-6ae0beb8447dd9a85ddaee97",
+          "features": [
+            "Family",
+            "High Protein",
+            "classic-plates",
+            "nutri-score-c",
+            "regional-specialty",
+            "Neu"
+          ]
+        },
+        {
+          "id": "6ae0bf44444e7a7ab4bd8163",
+          "title": "Chimichurri Garnelen mit Piri Piri",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R32_W11_NL_Q53541-3_Main_high-3640496a.jpg",
+          "alt": "Foto des Gerichts Chimichurri Garnelen mit Piri Piri.",
+          "intro": "dazu Zucchini und Paprika auf Reis",
+          "sourceUrl": "https://www.hellofresh.de/recipes/chimichurri-garnelen-mit-piri-piri-6ae0bf44444e7a7ab4bd8163",
+          "features": [
+            "Kalorien im Blick",
+            "Extra schnell",
+            "latin-american-faves",
+            "classic-plates",
+            "nutri-score-b",
+            "Healthy",
+            "Neu"
+          ]
+        },
+        {
+          "id": "6ae0bffa260107c454de25a7",
+          "title": "Tex-Mex-Teller mit veganen Filetstücken",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R7171_W13_DE_R53715-SP-1-3_Main_2_high-4e7d08b3.jpg",
+          "alt": "Foto des Gerichts Tex-Mex-Teller mit veganen Filetstücken.",
+          "intro": "Zubereitung in Air-Fryer oder Pfanne",
+          "sourceUrl": "https://www.hellofresh.de/recipes/tex-mex-teller-mit-veganen-filetstucken-6ae0bffa260107c454de25a7",
+          "features": [
+            "Air Fryer Friendly",
+            "Gesund genießen",
+            "High Protein",
+            "latin-american-faves",
+            "nutri-score-a",
+            "Vegetarisch",
+            "Healthy",
+            "dinner-bowls"
+          ]
+        },
+        {
+          "id": "6ae0c150447dd9a85ddaef31",
+          "title": "Hähnchenbrust mit Kohlrabi-Brokkoli-Auflauf",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF210201_R18_W13_DE_R2671-4_MB_Main_high-5706e632.jpg",
+          "alt": "Foto des Gerichts Hähnchenbrust mit Kohlrabi-Brokkoli-Auflauf.",
+          "intro": "in sahniger Soße",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchenbrust-mit-kohlrabi-brokkoli-auflauf-6ae0c150447dd9a85ddaef31",
+          "features": [
+            "Gesund genießen",
+            "Family",
+            "High Protein",
+            "Low Carb",
+            "nutri-score-b",
+            "regional-specialty",
+            "Kids Favorite",
+            "Healthy",
+            "one-pan"
+          ]
+        },
+        {
+          "id": "6aff2d5d790266406290236e",
+          "title": "Beyond Meat Burger mit Onion Rings & Tomate",
+          "diet": "Vegan",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R06_W45_DE_R26937-13_Main_F1_high-273d170f.jpg",
+          "alt": "Foto des Gerichts Beyond Meat Burger mit Onion Rings & Tomate.",
+          "intro": "dazu Kartoffelwedges, Karottenslaw und Dip",
+          "sourceUrl": "https://www.hellofresh.de/recipes/beyond-meat-burger-mit-onion-rings-and-tomate-6aff2d5d790266406290236e",
+          "features": [
+            "nutri-score-c",
+            "handhelds",
+            "North American",
+            "Vegan"
           ]
         }
       ]
