@@ -30,7 +30,7 @@
       "label": "2. Januar 2027 bis 8. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-05T11:54:45.235Z",
+  "generatedAt": "2026-12-06T11:51:12.222Z",
   "menus": {
     "2026-W48": {
       "week": "2026-W48",
@@ -66,8 +66,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W48",
@@ -2131,8 +2131,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -4263,32 +4263,31 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
-      "totalRecipes": 94,
+      "totalRecipes": 97,
       "recipes": [
         {
-          "id": "6a9fdc1fd83fec55e3ccba2a",
-          "title": "Strozzapretti Arrabiata mit Hähnchen",
+          "id": "6a9fdc3ed83fec55e3ccbc36",
+          "title": "Für die ganze Familie: Nachos & Weiderindersteak",
           "diet": "Nicht vegetarisch",
           "dietGroup": "non-vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R23_W50_DE_EXP2343-3_main_high-7307ff37.jpg",
-          "alt": "Foto des Gerichts Strozzapretti Arrabiata mit Hähnchen.",
-          "intro": "Oliven und Zitrone",
-          "sourceUrl": "https://www.hellofresh.de/recipes/strozzapretti-arrabiata-mit-hahnchen-6a9fdc1fd83fec55e3ccba2a",
+          "time": "35 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R41_W50_DE_-PM23220-13_main_edited_high-d3b67f9b.jpg",
+          "alt": "Foto des Gerichts Für die ganze Familie: Nachos & Weiderindersteak.",
+          "intro": "Salsa, Chorizo-Käse Dip und Jalapeno-Kräutercreme",
+          "sourceUrl": "https://www.hellofresh.de/recipes/fur-die-ganze-familie-nachos-and-weiderindersteak-6a9fdc3ed83fec55e3ccbc36",
           "features": [
-            "Extra schnell",
-            "High Protein",
-            "nutri-score-b",
-            "pasta-noodles",
-            "Mediterran",
-            "Healthy",
-            "Neu"
+            "nutri-score-d",
+            "latin-american-faves",
+            "Family",
+            "Low Carb",
+            "classic-plates",
+            "Merchan-surcharge"
           ]
         },
         {
@@ -4483,6 +4482,26 @@
             "South/SoutheastAsian",
             "Extra schnell",
             "dinner-bowls"
+          ]
+        },
+        {
+          "id": "6a9fdc6850d85bbd02ecbd78",
+          "title": "Steak vom Weiderind mit Wurzelgemüse",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R04_W37_DE_R59742-3main_high-e9b543a3.jpg",
+          "alt": "Foto des Gerichts Steak vom Weiderind mit Wurzelgemüse.",
+          "intro": "dazu Chimichurri",
+          "sourceUrl": "https://www.hellofresh.de/recipes/steak-vom-weiderind-mit-wurzelgemuse-6a9fdc6850d85bbd02ecbd78",
+          "features": [
+            "High Protein",
+            "classic-plates",
+            "nutri-score-b",
+            "latin-american-faves",
+            "10 Min. Vorbereitung",
+            "Healthy"
           ]
         },
         {
@@ -5649,6 +5668,26 @@
           ]
         },
         {
+          "id": "6a9fde4a50d85bbd02ece45d",
+          "title": "Hüftsteak vom Weiderind mit Beurre Rouge",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R20_W50_DE_PM60113-4_main_high-11cd56aa.jpg",
+          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Beurre Rouge.",
+          "intro": "dazu Raclette-Kartoffelgratin und Birnen-Feldsalat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-beurre-rouge-6a9fde4a50d85bbd02ece45d",
+          "features": [
+            "nutri-score-c",
+            "classic-plates",
+            "regional-specialty",
+            "Merchan-surcharge",
+            "Neu",
+            "festive-flavours"
+          ]
+        },
+        {
           "id": "6a9fde4dd83fec55e3cce478",
           "title": "Marry-Me-Chicken in sahniger Soße",
           "diet": "Nicht vegetarisch",
@@ -5896,6 +5935,27 @@
             "nutri-score-a",
             "regional-specialty",
             "Kalorien im Blick",
+            "Healthy"
+          ]
+        },
+        {
+          "id": "6a9fde73548a82de3e1acf2f",
+          "title": "Rinderhüftsteak mit Bouillonkartoffeln",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF211110_R02_W02_DE_R3732-1_KB_Main_high-9781d662.jpg",
+          "alt": "Foto des Gerichts Rinderhüftsteak mit Bouillonkartoffeln.",
+          "intro": "und Kräuterbutter, dazu Bohnengemüse mit Spinat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/rinderhuftsteak-mit-bouillonkartoffeln-6a9fde73548a82de3e1acf2f",
+          "features": [
+            "Family",
+            "ballaststoffreich",
+            "High Protein",
+            "nutri-score-b",
+            "classic-plates",
+            "classic-euro-dishes",
             "Healthy"
           ]
         },
@@ -6202,8 +6262,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -8253,8 +8313,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -10166,8 +10226,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -12267,8 +12327,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "5. Dezember 2026",
-      "checkedAt": "2026-12-05T11:54:37.302Z",
+      "importedAt": "6. Dezember 2026",
+      "checkedAt": "2026-12-06T11:51:02.694Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
