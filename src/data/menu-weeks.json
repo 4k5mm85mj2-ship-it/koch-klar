@@ -30,7 +30,7 @@
       "label": "2. Januar 2027 bis 8. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-06T11:51:12.222Z",
+  "generatedAt": "2026-12-07T13:19:37.176Z",
   "menus": {
     "2026-W48": {
       "week": "2026-W48",
@@ -66,8 +66,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W48",
@@ -2131,8 +2131,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -4263,12 +4263,12 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
-      "totalRecipes": 97,
+      "totalRecipes": 94,
       "recipes": [
         {
           "id": "6a9fdc3ed83fec55e3ccbc36",
@@ -4654,27 +4654,6 @@
           ]
         },
         {
-          "id": "6a9fdc88548a82de3e1aaa66",
-          "title": "Cajun-Chicken mit Salat in Buttermilch-Dressing",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "35 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R27_W20_DE_EXP3338-14_MAIN_high-61a77c26.jpg",
-          "alt": "Foto des Gerichts Cajun-Chicken mit Salat in Buttermilch-Dressing.",
-          "intro": "dazu Kartoffelwedges und Piri-Piri-Dip",
-          "sourceUrl": "https://www.hellofresh.de/recipes/cajun-chicken-mit-salat-in-buttermilch-dressing-6a9fdc88548a82de3e1aaa66",
-          "features": [
-            "nutri-score-b",
-            "classic-plates",
-            "Gesund genießen",
-            "High Protein",
-            "North American",
-            "10 Min. Vorbereitung",
-            "Healthy"
-          ]
-        },
-        {
           "id": "6a9fdc8c50d85bbd02ecc09a",
           "title": "Gnocchi in Balsamico-Kräuterbutter-Soße",
           "diet": "Vegetarisch",
@@ -4749,27 +4728,6 @@
             "regional-specialty",
             "Omas Klassiker",
             "Extra schnell"
-          ]
-        },
-        {
-          "id": "6a9fdc9350d85bbd02ecc10b",
-          "title": "„Weihnachtsbaum“ mit herzhafter Bolognese",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "20 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R05_W01_DE_EXP28482-1_Main_xmas2026__high-97ff34f2.jpg",
-          "alt": "Foto des Gerichts „Weihnachtsbaum“ mit herzhafter Bolognese.",
-          "intro": "aus Rinderhack mit goldenen Gnocchisternen",
-          "sourceUrl": "https://www.hellofresh.de/recipes/weihnachtsbaum-mit-herzhafter-bolognese-6a9fdc9350d85bbd02ecc10b",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "Mediterran",
-            "pasta-noodles",
-            "Extra schnell",
-            "High Protein",
-            "festive-flavours"
           ]
         },
         {
@@ -5205,25 +5163,6 @@
             "pasta-noodles",
             "regional-specialty",
             "Vegetarisch"
-          ]
-        },
-        {
-          "id": "6a9fdd44d83fec55e3cccf6e",
-          "title": "Cremige Paccheri Pasta mit Krustenschinken",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "20 Minuten",
-          "difficulty": "mittel",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R34_W45_DE_R4101-1_Main_-2R4101-13_high-9ad52259.jpg",
-          "alt": "Foto des Gerichts Cremige Paccheri Pasta mit Krustenschinken.",
-          "intro": "und Rosenkohl, getoppt mit Schnittlauch und Hartkäse",
-          "sourceUrl": "https://www.hellofresh.de/recipes/cremige-paccheri-pasta-mit-krustenschinken-6a9fdd44d83fec55e3cccf6e",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "pasta-noodles",
-            "Schnell",
-            "regional-specialty"
           ]
         },
         {
@@ -6262,8 +6201,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -6330,15 +6269,15 @@
         },
         {
           "id": "6a9fdc7750d85bbd02ecbeb3",
-          "title": "Butternusskürbis mit Baconmarmelade & Ziegenkäse",
+          "title": "Ofenkürbis mit Baconmarmelade & Ziegenkäse",
           "diet": "Nicht vegetarisch",
           "dietGroup": "non-vegetarian",
           "time": "35 Minuten",
           "difficulty": "einfach",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R74_W52_DE_R60105-5_main_high-e718ed91.jpg",
-          "alt": "Foto des Gerichts Butternusskürbis mit Baconmarmelade & Ziegenkäse.",
+          "alt": "Foto des Gerichts Ofenkürbis mit Baconmarmelade & Ziegenkäse.",
           "intro": "dazu Honig-glasierte Karotten & Salat mit Thymian-Vinaigrette",
-          "sourceUrl": "https://www.hellofresh.de/recipes/butternusskurbis-mit-baconmarmelade-and-ziegenkase-6a9fdc7750d85bbd02ecbeb3",
+          "sourceUrl": "https://www.hellofresh.de/recipes/ofenkurbis-mit-baconmarmelade-and-ziegenkase-6a9fdc7750d85bbd02ecbeb3",
           "features": [
             "nutri-score-c",
             "classic-plates",
@@ -7022,15 +6961,15 @@
         },
         {
           "id": "6a9fdd16548a82de3e1ab519",
-          "title": "Orangen-Graupen-Risotto mit Maronen und Burrata",
+          "title": "Graupen-Risotto mit Maronen und Burrata",
           "diet": "Vegetarisch",
           "dietGroup": "vegetarian",
           "time": "40 Minuten",
           "difficulty": "einfach",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R10_W51_DE_PM60111-4_main_high-fcc1f76d.jpg",
-          "alt": "Foto des Gerichts Orangen-Graupen-Risotto mit Maronen und Burrata.",
+          "alt": "Foto des Gerichts Graupen-Risotto mit Maronen und Burrata.",
           "intro": "dazu Kürbis, Haselnuss-Gremolata und Orangen-Balsamico",
-          "sourceUrl": "https://www.hellofresh.de/recipes/orangen-graupen-risotto-mit-maronen-und-burrata-6a9fdd16548a82de3e1ab519",
+          "sourceUrl": "https://www.hellofresh.de/recipes/graupen-risotto-mit-maronen-und-burrata-6a9fdd16548a82de3e1ab519",
           "features": [
             "Vegetarisch",
             "classic-plates",
@@ -7250,7 +7189,7 @@
           "dietGroup": "non-vegetarian",
           "time": "40 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R93_W46_DE_R61253-4_main_high-c78dcd66.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R82_W51_DE_R61253-7_Main_high_main_edited_high-61b6b1dd.jpg",
           "alt": "Foto des Gerichts Nürnberger Bratwürstchen mit Bayrisch Kraut.",
           "intro": "Kartoffelbrei und Senf",
           "sourceUrl": "https://www.hellofresh.de/recipes/nurnberger-bratwurstchen-mit-bayrisch-kraut-6a9fdd5a548a82de3e1aba6c",
@@ -8313,12 +8252,12 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
-      "totalRecipes": 92,
+      "totalRecipes": 90,
       "recipes": [
         {
           "id": "6a9fdcbe50d85bbd02ecc5d8",
@@ -8465,24 +8404,6 @@
             "pasta-noodles",
             "Extra schnell",
             "Vegetarisch"
-          ]
-        },
-        {
-          "id": "6a9fdce0d83fec55e3ccc77c",
-          "title": "Schupfnudeln mit knusprigem Rosenkohl",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R08_W07_DE_R32326-3_Main_5_high-7516fb11.jpg",
-          "alt": "Foto des Gerichts Schupfnudeln mit knusprigem Rosenkohl.",
-          "intro": "in Ziegenkäse-Thymian-Soße mit Haselnüssen",
-          "sourceUrl": "https://www.hellofresh.de/recipes/schupfnudeln-mit-knusprigem-rosenkohl-6a9fdce0d83fec55e3ccc77c",
-          "features": [
-            "nutri-score-c",
-            "regional-specialty",
-            "Vegetarisch",
-            "pasta-noodles"
           ]
         },
         {
@@ -10010,29 +9931,6 @@
           ]
         },
         {
-          "id": "6a9fdf2a50d85bbd02ecf54c",
-          "title": "Minestrone mit veganen Maultaschen",
-          "diet": "Vegan",
-          "dietGroup": "vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R32_W05_DE_R4137-6_Main_high-3c0a7974.jpg",
-          "alt": "Foto des Gerichts Minestrone mit veganen Maultaschen.",
-          "intro": "Buschbohnen, Lauch und frischen Kräutern",
-          "sourceUrl": "https://www.hellofresh.de/recipes/minestrone-mit-veganen-maultaschen-6a9fdf2a50d85bbd02ecf54c",
-          "features": [
-            "Gesund genießen",
-            "Family",
-            "Mediterran",
-            "nutri-score-b",
-            "soup-stew",
-            "Kalorien im Blick",
-            "Vegan",
-            "Healthy",
-            "season-winter"
-          ]
-        },
-        {
           "id": "6a9fdf3050d85bbd02ecf5c0",
           "title": "Putenbrust mit Maronensoße und Guanciale",
           "diet": "Nicht vegetarisch",
@@ -10226,8 +10124,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -11949,7 +11847,7 @@
           "dietGroup": "non-vegetarian",
           "time": "20 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R38_W25_DE_R30315-6_Main_high-28604e08.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R38_W25_DE_R30315-6_Main_high-cfce6909.jpg",
           "alt": "Foto des Gerichts Cajun-Großgarnelen auf Cannellinibohnen.",
           "intro": "mit Mais und Buttermilch-Zitronen-Dressing",
           "sourceUrl": "https://www.hellofresh.de/recipes/cajun-grossgarnelen-auf-cannellinibohnen-6a9fdf39548a82de3e1add1d",
@@ -12327,8 +12225,8 @@
           "label": "2. Januar 2027 bis 8. Januar 2027"
         }
       ],
-      "importedAt": "6. Dezember 2026",
-      "checkedAt": "2026-12-06T11:51:02.694Z",
+      "importedAt": "7. Dezember 2026",
+      "checkedAt": "2026-12-07T13:19:29.010Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
