@@ -34,7 +34,7 @@
       "label": "9. Januar 2027 bis 15. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-10T18:06:10.923Z",
+  "generatedAt": "2026-12-11T19:29:25.179Z",
   "menus": {
     "2026-W48": {
       "week": "2026-W48",
@@ -74,8 +74,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W48",
@@ -2143,8 +2143,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -4279,8 +4279,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -6156,12 +6156,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
-      "totalRecipes": 96,
+      "totalRecipes": 95,
       "recipes": [
         {
           "id": "6a9fdc5c548a82de3e1aa82a",
@@ -6783,7 +6783,7 @@
           "dietGroup": "non-vegetarian",
           "time": "15 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R24_W22_DE_EXP24251-1_Main__2high-5a1c580a.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R24_W22_DE_EXP24251-1_Main_-2high-b49f7edb.jpg",
           "alt": "Foto des Gerichts Hähnchenstreifen in sahnigem Curry.",
           "intro": "dazu Stir-Fry-Gemüse und Reis",
           "sourceUrl": "https://www.hellofresh.de/recipes/hahnchenstreifen-in-sahnigem-curry-6a9fdcee548a82de3e1ab23c",
@@ -6841,7 +6841,7 @@
           "dietGroup": "non-vegetarian",
           "time": "15 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R27_W07_DE_EXP2340-32_Main_high-45c91ea0.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R29_W04_DE_EXP2340-81_main_edited_high-500ffe3e.jpg",
           "alt": "Foto des Gerichts One Pan: Gnocchi-Pfanne mit Bacon.",
           "intro": "und Champignons in Chili-Sahne-Soße",
           "sourceUrl": "https://www.hellofresh.de/recipes/one-pan-gnocchi-pfanne-mit-bacon-6a9fdcf650d85bbd02ecca6f",
@@ -7745,25 +7745,6 @@
           ]
         },
         {
-          "id": "6a9fdec9d83fec55e3ccef97",
-          "title": "Pikantes Thai Erdnuss-Curry mit Chili-Tofu",
-          "diet": "Vegan",
-          "dietGroup": "vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R23_W44_DE_EXP23497-1_Main_high-3e6b0020.jpg",
-          "alt": "Foto des Gerichts Pikantes Thai Erdnuss-Curry mit Chili-Tofu.",
-          "intro": "dazu buntes Gemüse und Koriander",
-          "sourceUrl": "https://www.hellofresh.de/recipes/pikantes-thai-erdnuss-curry-mit-chili-tofu-6a9fdec9d83fec55e3ccef97",
-          "features": [
-            "noodle-stir-fry",
-            "nutri-score-c",
-            "South/SoutheastAsian",
-            "Extra schnell",
-            "Vegan"
-          ]
-        },
-        {
           "id": "6a9fdecb50d85bbd02eced60",
           "title": "Girasoli mit Tomate-Mozzarella aus dem Ofen",
           "diet": "Vegetarisch",
@@ -8125,12 +8106,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
-      "totalRecipes": 85,
+      "totalRecipes": 83,
       "recipes": [
         {
           "id": "6a9fdcbe50d85bbd02ecc5d8",
@@ -8436,27 +8417,6 @@
             "pasta-noodles",
             "Kids Favorite",
             "Healthy"
-          ]
-        },
-        {
-          "id": "6a9fdd26d83fec55e3ccccc2",
-          "title": "One Pan: Frische Eierspätzle mit Bacon",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R24_W18_DE_FAM1891-21_Main_high-f3918ab7.jpg",
-          "alt": "Foto des Gerichts One Pan: Frische Eierspätzle mit Bacon.",
-          "intro": "in cremiger Tomaten-Porree-Soße",
-          "sourceUrl": "https://www.hellofresh.de/recipes/one-pan-frische-eierspatzle-mit-bacon-6a9fdd26d83fec55e3ccccc2",
-          "features": [
-            "nutri-score-c",
-            "One-Pot-Gericht",
-            "Family",
-            "regional-specialty",
-            "10 Min. Vorbereitung",
-            "pasta-noodles",
-            "season-winter"
           ]
         },
         {
@@ -9114,26 +9074,6 @@
             "Kalorien im Blick",
             "High Protein",
             "global-collab-recipe"
-          ]
-        },
-        {
-          "id": "6a9fddad548a82de3e1ac0ca",
-          "title": "Spinat-Brezenknödel mit Rahmschwammerln",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "20 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R73_W36_DE_R59399-2main_edit_high-dcbc80c9.jpg",
-          "alt": "Foto des Gerichts Spinat-Brezenknödel mit Rahmschwammerln.",
-          "intro": "aus Austernpilzen und Champignons",
-          "sourceUrl": "https://www.hellofresh.de/recipes/spinat-brezenknodel-mit-rahmschwammerln-6a9fddad548a82de3e1ac0ca",
-          "features": [
-            "Family",
-            "Vegetarisch",
-            "classic-plates",
-            "Schnell",
-            "nutri-score-c",
-            "regional-specialty"
           ]
         },
         {
@@ -9898,8 +9838,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -12003,8 +11943,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
@@ -12050,7 +11990,8 @@
             "Kalorien im Blick",
             "Vegan",
             "Healthy",
-            "global-collab-recipe"
+            "global-collab-recipe",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -12128,7 +12069,8 @@
             "nutri-score-c",
             "pan-asian-plates",
             "Schnell",
-            "noodle-stir-fry"
+            "noodle-stir-fry",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -12381,7 +12323,8 @@
             "nutri-score-c",
             "pan-asian-plates",
             "noodle-stir-fry",
-            "Merchan-surcharge"
+            "Merchan-surcharge",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -12440,7 +12383,8 @@
           "features": [
             "nutri-score-c",
             "pan-asian-plates",
-            "handhelds"
+            "handhelds",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -12739,7 +12683,8 @@
             "nutri-score-c",
             "pan-asian-plates",
             "Schnell",
-            "Kalorien im Blick"
+            "Kalorien im Blick",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -12843,7 +12788,8 @@
             "nutri-score-b",
             "pan-asian-plates",
             "Kalorien im Blick",
-            "Healthy"
+            "Healthy",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -13173,7 +13119,8 @@
             "High Protein",
             "pan-asian-plates",
             "Kalorien im Blick",
-            "Healthy"
+            "Healthy",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -13400,7 +13347,8 @@
             "Kalorien im Blick",
             "pan-asian-plates",
             "dinner-bowls",
-            "Healthy"
+            "Healthy",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -13504,7 +13452,8 @@
             "pan-asian-plates",
             "Extra schnell",
             "Kalorien im Blick",
-            "Healthy"
+            "Healthy",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -13742,7 +13691,8 @@
             "nutri-score-b",
             "pan-asian-plates",
             "High Protein",
-            "classic-plates"
+            "classic-plates",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -13865,7 +13815,8 @@
             "Gesund genießen",
             "High Protein",
             "pan-asian-plates",
-            "Merchan-surcharge"
+            "Merchan-surcharge",
+            "cuisine-spotlight"
           ]
         },
         {
@@ -14111,8 +14062,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "10. Dezember 2026",
-      "checkedAt": "2026-12-10T18:06:01.661Z",
+      "importedAt": "11. Dezember 2026",
+      "checkedAt": "2026-12-11T19:29:17.162Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
