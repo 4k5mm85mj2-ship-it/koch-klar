@@ -30,7 +30,7 @@
       "label": "9. Januar 2027 bis 15. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-12T18:08:09.394Z",
+  "generatedAt": "2026-12-13T17:35:59.775Z",
   "menus": {
     "2026-W49": {
       "week": "2026-W49",
@@ -66,8 +66,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -2198,8 +2198,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -4071,12 +4071,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
-      "totalRecipes": 95,
+      "totalRecipes": 92,
       "recipes": [
         {
           "id": "6a9fdc5c548a82de3e1aa82a",
@@ -4094,26 +4094,6 @@
             "nutri-score-c",
             "pasta-noodles",
             "Mediterran",
-            "festive-flavours"
-          ]
-        },
-        {
-          "id": "6a9fdc6a548a82de3e1aa8e0",
-          "title": "Entenbrust in Pflaumensoße auf Selleriepüree",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "40 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R11_W51_DE_PM60108-4_main_high-2ed34ec2.jpg",
-          "alt": "Foto des Gerichts Entenbrust in Pflaumensoße auf Selleriepüree.",
-          "intro": "mit Rotkohl und Haselnuss-Crunch",
-          "sourceUrl": "https://www.hellofresh.de/recipes/entenbrust-in-pflaumensosse-auf-selleriepuree-6a9fdc6a548a82de3e1aa8e0",
-          "features": [
-            "classic-plates",
-            "classic-euro-dishes",
-            "nutri-score-c",
-            "Merchan-surcharge",
-            "Neu",
             "festive-flavours"
           ]
         },
@@ -4450,26 +4430,6 @@
             "dinner-bowls",
             "nutri-score-c",
             "North American"
-          ]
-        },
-        {
-          "id": "6a9fdcbf50d85bbd02ecc5f3",
-          "title": "Knusprige Entenbrust in süß-saurer Soße",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R236_W39_FR_RFR29598-8_Main_high-fa36c9a0.jpg",
-          "alt": "Foto des Gerichts Knusprige Entenbrust in süß-saurer Soße.",
-          "intro": "dazu Pfannengemüse und Jasminreis",
-          "sourceUrl": "https://www.hellofresh.de/recipes/knusprige-entenbrust-in-suss-saurer-sosse-6a9fdcbf50d85bbd02ecc5f3",
-          "features": [
-            "High Protein",
-            "nutri-score-b",
-            "Family",
-            "pan-asian-plates",
-            "noodle-stir-fry",
-            "Neu"
           ]
         },
         {
@@ -5921,26 +5881,6 @@
           ]
         },
         {
-          "id": "6a9fdf0d50d85bbd02ecf2c3",
-          "title": "Frische Strozzapreti mit Basilikum-Creme",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R36_W03_DE_EXP3329-10_Main_high-3746bb87.jpg",
-          "alt": "Foto des Gerichts Frische Strozzapreti mit Basilikum-Creme.",
-          "intro": "in Tomatensugo mit Pilzen",
-          "sourceUrl": "https://www.hellofresh.de/recipes/frische-strozzapreti-mit-basilikum-creme-6a9fdf0d50d85bbd02ecf2c3",
-          "features": [
-            "nutri-score-c",
-            "Mediterran",
-            "pasta-noodles",
-            "Extra schnell",
-            "Vegetarisch",
-            "season-winter"
-          ]
-        },
-        {
           "id": "6abf87c5a887bbccc21c54db",
           "title": "Udon-Nudeln mit knusprigen Hähnchen",
           "diet": "Nicht vegetarisch",
@@ -6017,12 +5957,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
-      "totalRecipes": 84,
+      "totalRecipes": 80,
       "recipes": [
         {
           "id": "6a9fdcbe50d85bbd02ecc5d8",
@@ -6267,26 +6207,6 @@
             "High Protein",
             "Kalorien im Blick",
             "Healthy"
-          ]
-        },
-        {
-          "id": "6a9fdd10d83fec55e3cccb7d",
-          "title": "Vegetarisches Maronen-Portobello-Ragout",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "50 Minuten",
-          "difficulty": "schwierig",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R10_W52_DE_PM4251-42_main_high-44aa2685.jpg",
-          "alt": "Foto des Gerichts Vegetarisches Maronen-Portobello-Ragout.",
-          "intro": "an Kartoffelklößen & Rotkohl, getoppt mit Butterbröseln",
-          "sourceUrl": "https://www.hellofresh.de/recipes/vegetarisches-maronen-portobello-ragout-6a9fdd10d83fec55e3cccb7d",
-          "features": [
-            "classic-plates",
-            "nutri-score-c",
-            "regional-specialty",
-            "Vegetarisch",
-            "Merchan-surcharge",
-            "festive-flavours"
           ]
         },
         {
@@ -7302,27 +7222,6 @@
           ]
         },
         {
-          "id": "6a9fdef550d85bbd02ecf050",
-          "title": "„Weihnachtsbaum“ mit herzhafter Bolognese",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "20 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R05_W01_DE_EXP28482-1_Main_xmas2026__high-50ea481d.jpg",
-          "alt": "Foto des Gerichts „Weihnachtsbaum“ mit herzhafter Bolognese.",
-          "intro": "aus Rinderhack mit goldenen Gnocchisternen",
-          "sourceUrl": "https://www.hellofresh.de/recipes/weihnachtsbaum-mit-herzhafter-bolognese-6a9fdef550d85bbd02ecf050",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "Mediterran",
-            "pasta-noodles",
-            "Extra schnell",
-            "High Protein",
-            "festive-flavours"
-          ]
-        },
-        {
           "id": "6a9fdef7d83fec55e3ccf433",
           "title": "Fettuccine Salmone: Pasta mit Lachsfilet",
           "diet": "Mit Fisch",
@@ -7358,27 +7257,6 @@
             "Extra schnell",
             "Vegetarisch",
             "festive-flavours"
-          ]
-        },
-        {
-          "id": "6a9fdf0b548a82de3e1ad9d1",
-          "title": "Schweinesteak mit Mini-Knödeln und Demi-glace",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R03_W08_DE_EXP49704-4_Main_high-4f7b5b27.jpg",
-          "alt": "Foto des Gerichts Schweinesteak mit Mini-Knödeln und Demi-glace.",
-          "intro": "dazu warmer Apfel-Rotkohl-Salat",
-          "sourceUrl": "https://www.hellofresh.de/recipes/schweinesteak-mit-mini-knodeln-und-demi-glace-6a9fdf0b548a82de3e1ad9d1",
-          "features": [
-            "nutri-score-c",
-            "classic-plates",
-            "Family",
-            "High Protein",
-            "regional-specialty",
-            "Extra schnell",
-            "Kalorien im Blick"
           ]
         },
         {
@@ -7420,25 +7298,6 @@
             "nutri-score-b",
             "regional-specialty",
             "Vegan"
-          ]
-        },
-        {
-          "id": "6a9fdf16d83fec55e3ccf673",
-          "title": "Lachs-Lasagne mit Rahmspinat",
-          "diet": "Mit Fisch",
-          "dietGroup": "non-vegetarian",
-          "time": "40 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R41_W29_DE_PM39459-3_Main_19_high-98823879.jpg",
-          "alt": "Foto des Gerichts Lachs-Lasagne mit Rahmspinat.",
-          "intro": "dazu frischer Babyspinat-Tomaten-Salat mit Zitronendressing",
-          "sourceUrl": "https://www.hellofresh.de/recipes/lachs-lasagne-mit-rahmspinat-6a9fdf16d83fec55e3ccf673",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "Mediterran",
-            "one-pan",
-            "Merchan-surcharge"
           ]
         },
         {
@@ -7764,8 +7623,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -9865,8 +9724,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
@@ -11980,8 +11839,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "12. Dezember 2026",
-      "checkedAt": "2026-12-12T18:07:59.136Z",
+      "importedAt": "13. Dezember 2026",
+      "checkedAt": "2026-12-13T17:35:49.232Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
