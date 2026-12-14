@@ -1,0 +1,101 @@
+{
+  "id": "6ac4f400b89f8537d5abb43e",
+  "title": "Japanische Tofu-Bowl mit Sushi-Reis Avocado und mariniertem Gemüse",
+  "diet": "Vegetarisch",
+  "dietGroup": "vegetarian",
+  "time": "25 Minuten",
+  "difficulty": "einfach",
+  "image": "https://img.hellofresh.com/f_auto,fl_lossy,h_640,q_auto,w_1200/hellofresh_s3/image/HF_Y27_R64_W03_DE_R2039-3_main_high-71e739e9.jpg",
+  "alt": "Foto des Gerichts Japanische Tofu-Bowl mit Sushi-Reis Avocado und mariniertem Gemüse.",
+  "intro": "Löffel dich glücklich. Wir lieben farbenfrohe Bowl-Rezepte, bei denen Du alle Zutaten aus einer Schüssel isst. Hier haben wir für dich ein buntes Gericht mit extra viel frischem Gemüse kreiert – was will man mehr?",
+  "sourceUrl": "https://www.hellofresh.de/recipes/japanische-tofu-bowl-mit-sushi-reis-6ac4f400b89f8537d5abb43e",
+  "features": [
+    "nutri-score-b",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "Vegetarisch",
+    "Family",
+    "Neu",
+    "cuisine-spotlight"
+  ],
+  "servings": "2 Portionen",
+  "ingredients": [
+    {
+      "name": "Sushireis",
+      "amount": "150 g"
+    },
+    {
+      "name": "Gurke",
+      "amount": "1 Stück"
+    },
+    {
+      "name": "Sojasoße",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Sesamöl",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Karotte",
+      "amount": "1 Stück"
+    },
+    {
+      "name": "Mayonnaise",
+      "amount": "25 g"
+    },
+    {
+      "name": "Avocado",
+      "amount": "1 Stück"
+    },
+    {
+      "name": "Schwarzkümmel",
+      "amount": "2 g"
+    },
+    {
+      "name": "Hoisinsoße",
+      "amount": "30 g"
+    },
+    {
+      "name": "Knoblauchzehe",
+      "amount": "1 Stück",
+      "packaging": "Kleine feste Zehe mit trockener, papierartiger Schale, lose im Zutatenbeutel."
+    },
+    {
+      "name": "Sesamsamen",
+      "amount": "10 g"
+    },
+    {
+      "name": "süßer Chili-Grill-Tofu",
+      "amount": "180 g"
+    },
+    {
+      "name": "Esslöffel Weißweinessig",
+      "amount": "1"
+    },
+    {
+      "name": "nach Geschmack Salz",
+      "amount": "Menge laut Originalrezept"
+    },
+    {
+      "name": "nach Geschmack Pfeffer",
+      "amount": "Menge laut Originalrezept"
+    },
+    {
+      "name": "Esslöffel Öl",
+      "amount": "1"
+    },
+    {
+      "name": "Wasser",
+      "amount": "300 ml"
+    }
+  ],
+  "steps": [
+    "Sushi-Reis in einem Sieb mit kaltem Wasser* abspülen. In einen kleinen Topf mit Deckel Sushireis, Salz* und 200 ml [300 ml | 400 ml] Wasser* geben, aufkochen, Hitze reduzieren und 15 Min. abgedeckt kochen lassen. Vom Herd nehmen und 10 Min. abgedeckt ziehen lassen.",
+    "Tofu jeweils in 6 Scheiben schneiden. Knoblauch abziehen. In einer großen Schüssel Hoisin Soße, 1 EL [1,5 EL | 2 EL] Sojasoße und 1 EL [1,5 EL | 2 EL] Sesamöl verrühren, Knoblauch hineinpressen und Tofuscheiben darin marinieren.",
+    "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Tofu darin 4 – 5 Min. rundum goldbraun anbraten. Die Schüssel aufbewahren.",
+    "Gurke schräg in lange, dünne Scheiben schneiden. Karotte schälen und grob raspeln. In der großen Schüssel aus Schritt 3 Gurkenscheiben, Karottenraspel, Schwarzkümmel und Mayonnaise miteinander vermengen. Mit 1 EL [1,5 EL | 2 EL] Essig*, Salz* und Pfeffer* abschmecken.",
+    "Nach der Garzeit restliche Sojasoße, Sesamöl und etwas Essig* unter den Reis heben. Avocado halbieren, entkernen und das Fruchtfleisch in feine Streifen schneiden.",
+    "Sushireis auf tiefe Teller verteilen. Tofu, Avocado und Karotten-Gurkensalat darauf verteilen. Mit Sesam garnieren. Guten Appetit!"
+  ]
+}
