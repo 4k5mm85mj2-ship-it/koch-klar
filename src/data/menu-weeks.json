@@ -30,7 +30,7 @@
       "label": "9. Januar 2027 bis 15. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-14T19:09:12.406Z",
+  "generatedAt": "2026-12-15T23:01:26.643Z",
   "menus": {
     "2026-W49": {
       "week": "2026-W49",
@@ -66,8 +66,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -2198,8 +2198,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -4071,8 +4071,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -4584,7 +4584,6 @@
           "features": [
             "Gesund genießen",
             "handhelds",
-            "ballaststoffreich",
             "High Protein",
             "latin-american-faves",
             "nutri-score-a",
@@ -5956,12 +5955,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
-      "totalRecipes": 79,
+      "totalRecipes": 75,
       "recipes": [
         {
           "id": "6a9fdcbe50d85bbd02ecc5d8",
@@ -6183,8 +6182,7 @@
           "features": [
             "pasta-noodles",
             "nutri-score-c",
-            "High Protein",
-            "regional-specialty"
+            "High Protein"
           ]
         },
         {
@@ -6206,26 +6204,6 @@
             "High Protein",
             "Kalorien im Blick",
             "Healthy"
-          ]
-        },
-        {
-          "id": "6a9fdd10d83fec55e3cccb7d",
-          "title": "Vegetarisches Maronen-Portobello-Ragout",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "50 Minuten",
-          "difficulty": "schwierig",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R10_W52_DE_PM4251-42_main_high-44aa2685.jpg",
-          "alt": "Foto des Gerichts Vegetarisches Maronen-Portobello-Ragout.",
-          "intro": "an Kartoffelklößen & Rotkohl, getoppt mit Butterbröseln",
-          "sourceUrl": "https://www.hellofresh.de/recipes/vegetarisches-maronen-portobello-ragout-6a9fdd10d83fec55e3cccb7d",
-          "features": [
-            "classic-plates",
-            "nutri-score-c",
-            "regional-specialty",
-            "Vegetarisch",
-            "Merchan-surcharge",
-            "festive-flavours"
           ]
         },
         {
@@ -6615,7 +6593,6 @@
           "sourceUrl": "https://www.hellofresh.de/recipes/birnen-im-krustenschinken-mit-bunten-bohnen-6a9fdd6f548a82de3e1abbfa",
           "features": [
             "classic-plates",
-            "ballaststoffreich",
             "nutri-score-b",
             "regional-specialty"
           ]
@@ -6660,26 +6637,6 @@
           ]
         },
         {
-          "id": "6a9fdd79548a82de3e1abc90",
-          "title": "Paccheri-Pasta mit tomatiger Cremesoße",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R29_W18_DE_EXP2652-19_Main_high-f1220642.jpg",
-          "alt": "Foto des Gerichts Paccheri-Pasta mit tomatiger Cremesoße.",
-          "intro": "Chorizo und Porree",
-          "sourceUrl": "https://www.hellofresh.de/recipes/paccheri-pasta-mit-tomatiger-cremesosse-6a9fdd79548a82de3e1abc90",
-          "features": [
-            "nutri-score-d",
-            "Family",
-            "Mediterran",
-            "pasta-noodles",
-            "Extra schnell",
-            "season-winter"
-          ]
-        },
-        {
           "id": "6a9fdd79d83fec55e3ccd3a1",
           "title": "Scharfes Piri-Piri-Hähnchen",
           "diet": "Nicht vegetarisch",
@@ -6692,7 +6649,6 @@
           "sourceUrl": "https://www.hellofresh.de/recipes/scharfes-piri-piri-hahnchen-6a9fdd79d83fec55e3ccd3a1",
           "features": [
             "Gesund genießen",
-            "ballaststoffreich",
             "High Protein",
             "Low Carb",
             "nutri-score-a",
@@ -7163,27 +7119,6 @@
           ]
         },
         {
-          "id": "6a9fdef550d85bbd02ecf050",
-          "title": "„Weihnachtsbaum“ mit herzhafter Bolognese",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "20 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y24_R05_W01_DE_EXP28482-1_Main_xmas2026__high-50ea481d.jpg",
-          "alt": "Foto des Gerichts „Weihnachtsbaum“ mit herzhafter Bolognese.",
-          "intro": "aus Rinderhack mit goldenen Gnocchisternen",
-          "sourceUrl": "https://www.hellofresh.de/recipes/weihnachtsbaum-mit-herzhafter-bolognese-6a9fdef550d85bbd02ecf050",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "Mediterran",
-            "pasta-noodles",
-            "Extra schnell",
-            "High Protein",
-            "festive-flavours"
-          ]
-        },
-        {
           "id": "6a9fdef7d83fec55e3ccf433",
           "title": "Fettuccine Salmone: Pasta mit Lachsfilet",
           "diet": "Mit Fisch",
@@ -7219,27 +7154,6 @@
             "Extra schnell",
             "Vegetarisch",
             "festive-flavours"
-          ]
-        },
-        {
-          "id": "6a9fdf0b548a82de3e1ad9d1",
-          "title": "Schweinesteak mit Mini-Knödeln und Demi-glace",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R03_W08_DE_EXP49704-4_Main_high-4f7b5b27.jpg",
-          "alt": "Foto des Gerichts Schweinesteak mit Mini-Knödeln und Demi-glace.",
-          "intro": "dazu warmer Apfel-Rotkohl-Salat",
-          "sourceUrl": "https://www.hellofresh.de/recipes/schweinesteak-mit-mini-knodeln-und-demi-glace-6a9fdf0b548a82de3e1ad9d1",
-          "features": [
-            "nutri-score-c",
-            "classic-plates",
-            "Family",
-            "High Protein",
-            "regional-specialty",
-            "Extra schnell",
-            "Kalorien im Blick"
           ]
         },
         {
@@ -7279,8 +7193,7 @@
             "classic-plates",
             "Family",
             "nutri-score-b",
-            "regional-specialty",
-            "Vegan"
+            "regional-specialty"
           ]
         },
         {
@@ -7357,7 +7270,6 @@
           "features": [
             "classic-plates",
             "Gesund genießen",
-            "ballaststoffreich",
             "High Protein",
             "latin-american-faves",
             "Low Carb",
@@ -7606,12 +7518,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
-      "totalRecipes": 99,
+      "totalRecipes": 100,
       "recipes": [
         {
           "id": "6a9fdcee50d85bbd02ecc998",
@@ -8528,7 +8440,6 @@
           "intro": "dazu Chili-Pfannkuchen und Avocado",
           "sourceUrl": "https://www.hellofresh.de/recipes/susskartoffel-kokos-eintopf-mit-schwarzen-bohnen-6a9fdddb548a82de3e1ac461",
           "features": [
-            "ballaststoffreich",
             "nutri-score-b",
             "soup-stew",
             "Vegan",
@@ -8588,7 +8499,6 @@
           "intro": "und gebackenen Kirschtomaten",
           "sourceUrl": "https://www.hellofresh.de/recipes/cajun-style-pasta-mit-karamellisiertem-bacon-6a9fdde0d83fec55e3ccdbdd",
           "features": [
-            "ballaststoffreich",
             "North American",
             "nutri-score-c",
             "pasta-noodles"
@@ -9045,6 +8955,27 @@
           ]
         },
         {
+          "id": "6a9fdf0850d85bbd02ecf247",
+          "title": "Konfierte Entenkeule mit Bratkartoffeln",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "45 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R96_W51_DE_PM60379-6_main_high-aa90e2b3.jpg",
+          "alt": "Foto des Gerichts Konfierte Entenkeule mit Bratkartoffeln.",
+          "intro": "dazu Champignonsoße, Zwiebelmarmelade und Feldsalat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/konfierte-entenkeule-mit-bratkartoffeln-6a9fdf0850d85bbd02ecf247",
+          "features": [
+            "classic-euro-dishes",
+            "classic-plates",
+            "nutri-score-b",
+            "High Protein",
+            "Healthy",
+            "Merchan-surcharge",
+            "festive-flavours"
+          ]
+        },
+        {
           "id": "6a9fdf11548a82de3e1ada4c",
           "title": "Seehecht-Pannfisch und Bratkartoffeln vom Blech",
           "diet": "Mit Fisch",
@@ -9231,7 +9162,6 @@
           "sourceUrl": "https://www.hellofresh.de/recipes/rinderhuftsteak-mit-pflaumenketchup-6a9fdf30548a82de3e1adc51",
           "features": [
             "Family",
-            "ballaststoffreich",
             "High Protein",
             "Kalorien im Blick",
             "nutri-score-b",
@@ -9315,7 +9245,6 @@
           "features": [
             "dinner-bowls",
             "Gesund genießen",
-            "ballaststoffreich",
             "High Protein",
             "Low Carb",
             "North American",
@@ -9686,12 +9615,12 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
-      "totalRecipes": 96,
+      "totalRecipes": 100,
       "recipes": [
         {
           "id": "6ac4f27cb89f8537d5ab96d5",
@@ -9868,7 +9797,6 @@
           "sourceUrl": "https://www.hellofresh.de/recipes/rinderhuftsteak-mit-pflaumenketchup-6ac4f2869df5191f3162ceff",
           "features": [
             "Family",
-            "ballaststoffreich",
             "High Protein",
             "Kalorien im Blick",
             "nutri-score-b",
@@ -10235,6 +10163,27 @@
             "North American",
             "Kalorien im Blick",
             "High Protein"
+          ]
+        },
+        {
+          "id": "6ac4f2b2b89f8537d5ab9a65",
+          "title": "Entenconfit mit Rotweinsoße und Rosenkohl",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R95_W45_DE_VP60790-3_main_high-f4750d13.jpg",
+          "alt": "Foto des Gerichts Entenconfit mit Rotweinsoße und Rosenkohl.",
+          "intro": "dazu Kartoffelstampf",
+          "sourceUrl": "https://www.hellofresh.de/recipes/entenconfit-mit-rotweinsosse-und-rosenkohl-6ac4f2b2b89f8537d5ab9a65",
+          "features": [
+            "classic-plates",
+            "Family",
+            "nutri-score-b",
+            "High Protein",
+            "Healthy",
+            "regional-specialty",
+            "Merchan-surcharge"
           ]
         },
         {
@@ -10679,6 +10628,28 @@
           ]
         },
         {
+          "id": "6ac4f2e9b835e5174eb73864",
+          "title": "Hüftsteak vom Weiderind mit Rote Beete-Salat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R68_W01_DE_R49386-7_main_high_main_edited_high-9ce04052.jpg",
+          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Rote Beete-Salat.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-rote-beete-salat-6ac4f2e9b835e5174eb73864",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "nutri-score-a",
+            "Taste of Middle East",
+            "Healthy",
+            "healthy-kickstart"
+          ]
+        },
+        {
           "id": "6ac4f2ebb835e5174eb7389a",
           "title": "Sweet & sticky Tofu mit Erdnüssen",
           "diet": "Vegetarisch",
@@ -10907,6 +10878,24 @@
           ]
         },
         {
+          "id": "6ac4f305b835e5174eb73a80",
+          "title": "Skandinavischer Lachsteller",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R35_W47_DE_R58133-3_main_high-8320af9a.jpg",
+          "alt": "Foto des Gerichts Skandinavischer Lachsteller.",
+          "intro": "mit Dill-Kartoffeln und Apfel-Beete-Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/skandinavischer-lachsteller-6ac4f305b835e5174eb73a80",
+          "features": [
+            "High Protein",
+            "classic-euro-dishes",
+            "classic-plates",
+            "nutri-score-b"
+          ]
+        },
+        {
           "id": "6ac4f308b835e5174eb73ab7",
           "title": "Slytherin-Hähnchenbrustfilet mit Knoblauch",
           "diet": "Nicht vegetarisch",
@@ -10940,7 +10929,6 @@
           "intro": "und gebackenen Kirschtomaten",
           "sourceUrl": "https://www.hellofresh.de/recipes/cajun-style-pasta-mit-karamellisiertem-bacon-6ac4f309b835e5174eb73abd",
           "features": [
-            "ballaststoffreich",
             "North American",
             "nutri-score-c",
             "pasta-noodles"
@@ -10979,7 +10967,6 @@
           "features": [
             "dinner-bowls",
             "Gesund genießen",
-            "ballaststoffreich",
             "High Protein",
             "Low Carb",
             "North American",
@@ -11257,6 +11244,26 @@
             "nutri-score-b",
             "regional-specialty",
             "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f32db835e5174eb73d5c",
+          "title": "Griechisches Souvlaki-Steak vom Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R61_W01_DE_R38221-31_main_high-d3215aa4.jpg",
+          "alt": "Foto des Gerichts Griechisches Souvlaki-Steak vom Weiderind.",
+          "intro": "auf Bulgur, dazu Rote Beete-Salat und Aioli-Joghurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/griechisches-souvlaki-steak-vom-weiderind-6ac4f32db835e5174eb73d5c",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Mediterran",
+            "nutri-score-a",
+            "Healthy"
           ]
         },
         {
@@ -11719,8 +11726,8 @@
           "label": "9. Januar 2027 bis 15. Januar 2027"
         }
       ],
-      "importedAt": "14. Dezember 2026",
-      "checkedAt": "2026-12-14T19:09:02.660Z",
+      "importedAt": "16. Dezember 2026",
+      "checkedAt": "2026-12-15T23:01:13.599Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
@@ -11740,7 +11747,6 @@
           "features": [
             "classic-plates",
             "Family",
-            "ballaststoffreich",
             "nutri-score-c",
             "regional-specialty",
             "Vegetarisch"
@@ -13335,7 +13341,7 @@
           "dietGroup": "non-vegetarian",
           "time": "40 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R84_W46_DE_R60309-3_main_high-075259b9.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R84_W46_DE_R60309-3_main_high-e15d6b90.jpg",
           "alt": "Foto des Gerichts Jamaican Jerk Hähnchenkeule.",
           "intro": "mit Bohnen-Reis und Limetten-Coleslaw",
           "sourceUrl": "https://www.hellofresh.de/recipes/jamaican-jerk-hahnchenkeule-6ac4f4d8b89f8537d5abc1eb",
@@ -13426,7 +13432,6 @@
             "dinner-bowls",
             "nutri-score-a",
             "High Protein",
-            "ballaststoffreich",
             "Healthy",
             "latin-american-faves",
             "Merchan-surcharge",
