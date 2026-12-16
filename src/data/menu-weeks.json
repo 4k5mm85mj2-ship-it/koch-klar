@@ -30,7 +30,7 @@
       "label": "9. Januar 2027 bis 15. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-15T23:01:26.643Z",
+  "generatedAt": "2026-12-16T14:20:37.250Z",
   "menus": {
     "2026-W49": {
       "week": "2026-W49",
@@ -67,7 +67,7 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W49",
@@ -2199,7 +2199,7 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -4072,7 +4072,7 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -5956,11 +5956,11 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
-      "totalRecipes": 75,
+      "totalRecipes": 78,
       "recipes": [
         {
           "id": "6a9fdcbe50d85bbd02ecc5d8",
@@ -6065,6 +6065,26 @@
             "Vegetarisch",
             "Healthy",
             "dinner-bowls"
+          ]
+        },
+        {
+          "id": "6a9fdcde548a82de3e1ab0f1",
+          "title": "Strozzapreti mit Brokkoli-Käse-Soße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R36_W23_DE_EXP3728-13_Main_high-233c45a3.jpg",
+          "alt": "Foto des Gerichts Strozzapreti mit Brokkoli-Käse-Soße.",
+          "intro": "getoppt mit Basilikum",
+          "sourceUrl": "https://www.hellofresh.de/recipes/strozzapreti-mit-brokkoli-kase-sosse-6a9fdcde548a82de3e1ab0f1",
+          "features": [
+            "nutri-score-b",
+            "Family",
+            "Mediterran",
+            "pasta-noodles",
+            "Extra schnell",
+            "Vegetarisch"
           ]
         },
         {
@@ -6883,6 +6903,25 @@
           ]
         },
         {
+          "id": "6a9fddba548a82de3e1ac1a1",
+          "title": "One Pan: Pikante Reispfanne nach Jambalaya-Art",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "30 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R26_W52_DE_EXP3740-9_Main_high-50551164.jpg",
+          "alt": "Foto des Gerichts One Pan: Pikante Reispfanne nach Jambalaya-Art.",
+          "intro": "mit Maiskolben und Joghurtdip",
+          "sourceUrl": "https://www.hellofresh.de/recipes/one-pan-pikante-reispfanne-nach-jambalaya-art-6a9fddba548a82de3e1ac1a1",
+          "features": [
+            "One-Pot-Gericht",
+            "nutri-score-c",
+            "Vegetarisch",
+            "noodle-stir-fry",
+            "world-flavors"
+          ]
+        },
+        {
           "id": "6a9fde7b50d85bbd02ece831",
           "title": "Teriyaki-Hähnchen auf Spitzkohl-Pfanne",
           "diet": "Nicht vegetarisch",
@@ -7197,6 +7236,25 @@
           ]
         },
         {
+          "id": "6a9fdf16d83fec55e3ccf673",
+          "title": "Lachs-Lasagne mit Rahmspinat",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "40 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R41_W29_DE_PM39459-3_Main_19_high-98823879.jpg",
+          "alt": "Foto des Gerichts Lachs-Lasagne mit Rahmspinat.",
+          "intro": "dazu frischer Babyspinat-Tomaten-Salat mit Zitronendressing",
+          "sourceUrl": "https://www.hellofresh.de/recipes/lachs-lasagne-mit-rahmspinat-6a9fdf16d83fec55e3ccf673",
+          "features": [
+            "nutri-score-c",
+            "Family",
+            "Mediterran",
+            "one-pan",
+            "Merchan-surcharge"
+          ]
+        },
+        {
           "id": "6a9fdf17548a82de3e1adac3",
           "title": "Glasierte vegane Filetstücke auf Miso-Stampf",
           "diet": "Vegan",
@@ -7220,15 +7278,15 @@
         },
         {
           "id": "6a9fdf1dd83fec55e3ccf77f",
-          "title": "Pad Kra Pao mit krosser Entebrust",
+          "title": "Pad Kra Pao mit Ente kross",
           "diet": "Nicht vegetarisch",
           "dietGroup": "non-vegetarian",
           "time": "25 Minuten",
           "difficulty": "einfach",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R68_W38_DE_R59899-5main_high-0082005d.jpg",
-          "alt": "Foto des Gerichts Pad Kra Pao mit krosser Entebrust.",
+          "alt": "Foto des Gerichts Pad Kra Pao mit Ente kross.",
           "intro": "dazu Thai-Basilikum und Wok-Gemüse",
-          "sourceUrl": "https://www.hellofresh.de/recipes/pad-kra-pao-mit-krosser-entebrust-6a9fdf1dd83fec55e3ccf77f",
+          "sourceUrl": "https://www.hellofresh.de/recipes/pad-kra-pao-mit-ente-kross-6a9fdf1dd83fec55e3ccf77f",
           "features": [
             "nutri-score-b",
             "classic-plates",
@@ -7462,15 +7520,15 @@
         },
         {
           "id": "6aec5be5d5dad242861e68b1",
-          "title": "Usbekisches Pilau mit Hackfleisch von Weiderind",
+          "title": "Usbekisches Pilau mit Hackfleisch vom Weiderind",
           "diet": "Nicht vegetarisch",
           "dietGroup": "non-vegetarian",
           "time": "20 Minuten",
           "difficulty": "einfach",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R56_W21_DE_EXP51239-2_main_high-cc1ee212.jpg",
-          "alt": "Foto des Gerichts Usbekisches Pilau mit Hackfleisch von Weiderind.",
+          "alt": "Foto des Gerichts Usbekisches Pilau mit Hackfleisch vom Weiderind.",
           "intro": "mit Karotte und Kräuter",
-          "sourceUrl": "https://www.hellofresh.de/recipes/usbekisches-pilau-mit-hackfleisch-von-weiderind-6aec5be5d5dad242861e68b1",
+          "sourceUrl": "https://www.hellofresh.de/recipes/usbekisches-pilau-mit-hackfleisch-vom-weiderind-6aec5be5d5dad242861e68b1",
           "features": [
             "nutri-score-b",
             "Gesund genießen",
@@ -7519,7 +7577,7 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -9616,11 +9674,11 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
-      "totalRecipes": 100,
+      "totalRecipes": 97,
       "recipes": [
         {
           "id": "6ac4f27cb89f8537d5ab96d5",
@@ -10628,28 +10686,6 @@
           ]
         },
         {
-          "id": "6ac4f2e9b835e5174eb73864",
-          "title": "Hüftsteak vom Weiderind mit Rote Beete-Salat",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R68_W01_DE_R49386-7_main_high_main_edited_high-9ce04052.jpg",
-          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Rote Beete-Salat.",
-          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
-          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-rote-beete-salat-6ac4f2e9b835e5174eb73864",
-          "features": [
-            "classic-plates",
-            "Gesund genießen",
-            "High Protein",
-            "Low Carb",
-            "nutri-score-a",
-            "Taste of Middle East",
-            "Healthy",
-            "healthy-kickstart"
-          ]
-        },
-        {
           "id": "6ac4f2ebb835e5174eb7389a",
           "title": "Sweet & sticky Tofu mit Erdnüssen",
           "diet": "Vegetarisch",
@@ -10875,24 +10911,6 @@
             "Family",
             "regional-specialty",
             "10 Min. Vorbereitung"
-          ]
-        },
-        {
-          "id": "6ac4f305b835e5174eb73a80",
-          "title": "Skandinavischer Lachsteller",
-          "diet": "Mit Fisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R35_W47_DE_R58133-3_main_high-8320af9a.jpg",
-          "alt": "Foto des Gerichts Skandinavischer Lachsteller.",
-          "intro": "mit Dill-Kartoffeln und Apfel-Beete-Salat",
-          "sourceUrl": "https://www.hellofresh.de/recipes/skandinavischer-lachsteller-6ac4f305b835e5174eb73a80",
-          "features": [
-            "High Protein",
-            "classic-euro-dishes",
-            "classic-plates",
-            "nutri-score-b"
           ]
         },
         {
@@ -11244,26 +11262,6 @@
             "nutri-score-b",
             "regional-specialty",
             "Merchan-surcharge"
-          ]
-        },
-        {
-          "id": "6ac4f32db835e5174eb73d5c",
-          "title": "Griechisches Souvlaki-Steak vom Weiderind",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R61_W01_DE_R38221-31_main_high-d3215aa4.jpg",
-          "alt": "Foto des Gerichts Griechisches Souvlaki-Steak vom Weiderind.",
-          "intro": "auf Bulgur, dazu Rote Beete-Salat und Aioli-Joghurt",
-          "sourceUrl": "https://www.hellofresh.de/recipes/griechisches-souvlaki-steak-vom-weiderind-6ac4f32db835e5174eb73d5c",
-          "features": [
-            "classic-plates",
-            "Gesund genießen",
-            "High Protein",
-            "Mediterran",
-            "nutri-score-a",
-            "Healthy"
           ]
         },
         {
@@ -11727,7 +11725,7 @@
         }
       ],
       "importedAt": "16. Dezember 2026",
-      "checkedAt": "2026-12-15T23:01:13.599Z",
+      "checkedAt": "2026-12-16T14:20:24.356Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
