@@ -30,7 +30,7 @@
       "label": "16. Januar 2027 bis 22. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-20T09:19:45.583Z",
+  "generatedAt": "2026-12-21T10:30:49.902Z",
   "menus": {
     "2026-W50": {
       "week": "2026-W50",
@@ -66,8 +66,8 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -1939,8 +1939,8 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -3823,8 +3823,8 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -5369,12 +5369,12 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
-      "totalRecipes": 99,
+      "totalRecipes": 98,
       "recipes": [
         {
           "id": "6a9fdcee50d85bbd02ecc998",
@@ -6518,25 +6518,6 @@
           ]
         },
         {
-          "id": "6a9fde0c548a82de3e1ac885",
-          "title": "Gebratene Spätzle mit Bacon und Spitzkohl",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF220322_R13_W20_DE_R1037-27_MB_Main_high-bda79ecd.jpg",
-          "alt": "Foto des Gerichts Gebratene Spätzle mit Bacon und Spitzkohl.",
-          "intro": "dazu würziger Cheddar und Schnittlauch",
-          "sourceUrl": "https://www.hellofresh.de/recipes/gebratene-spatzle-mit-bacon-und-spitzkohl-6a9fde0c548a82de3e1ac885",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "regional-specialty",
-            "Omas Klassiker",
-            "pasta-noodles"
-          ]
-        },
-        {
           "id": "6a9fdec6d83fec55e3ccef3d",
           "title": "Udon-Nudeln mit Shimeji-Pilzen und Bacon-Topping",
           "diet": "Nicht vegetarisch",
@@ -7447,12 +7428,12 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
-      "totalRecipes": 97,
+      "totalRecipes": 100,
       "recipes": [
         {
           "id": "6ac4f27cb89f8537d5ab96d5",
@@ -8460,6 +8441,28 @@
           ]
         },
         {
+          "id": "6ac4f2e9b835e5174eb73864",
+          "title": "Hüftsteak vom Weiderind mit Rote Beete-Salat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R68_W01_DE_R49386-7_main_high_main_edited_high-9ce04052.jpg",
+          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Rote Beete-Salat.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-rote-beete-salat-6ac4f2e9b835e5174eb73864",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "nutri-score-a",
+            "Taste of Middle East",
+            "Healthy",
+            "healthy-kickstart"
+          ]
+        },
+        {
           "id": "6ac4f2ebb835e5174eb7389a",
           "title": "Sweet & sticky Tofu mit Erdnüssen",
           "diet": "Vegetarisch",
@@ -8505,7 +8508,7 @@
           "dietGroup": "non-vegetarian",
           "time": "30 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R04_W43_GL_R47046-1_MT_main_edit_high-117eafbe.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R24_W44_DE_R47046-4_Main_high-eca88dfe.jpg",
           "alt": "Foto des Gerichts Monster-Hot-Dog mit Rostbratwurst.",
           "intro": "salatiger Zunge und Kartoffelzähnen",
           "sourceUrl": "https://www.hellofresh.de/recipes/monster-hot-dog-mit-rostbratwurst-6ac4f2f3b89f8537d5ab9fdb",
@@ -8685,6 +8688,24 @@
             "Family",
             "regional-specialty",
             "10 Min. Vorbereitung"
+          ]
+        },
+        {
+          "id": "6ac4f305b835e5174eb73a80",
+          "title": "Skandinavischer Lachsteller",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R35_W47_DE_R58133-3_main_high-8320af9a.jpg",
+          "alt": "Foto des Gerichts Skandinavischer Lachsteller.",
+          "intro": "mit Dill-Kartoffeln und Apfel-Beete-Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/skandinavischer-lachsteller-6ac4f305b835e5174eb73a80",
+          "features": [
+            "High Protein",
+            "classic-euro-dishes",
+            "classic-plates",
+            "nutri-score-b"
           ]
         },
         {
@@ -9036,6 +9057,26 @@
             "nutri-score-b",
             "regional-specialty",
             "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f32db835e5174eb73d5c",
+          "title": "Griechisches Souvlaki-Steak vom Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R61_W01_DE_R38221-31_main_high-d3215aa4.jpg",
+          "alt": "Foto des Gerichts Griechisches Souvlaki-Steak vom Weiderind.",
+          "intro": "auf Bulgur, dazu Rote Beete-Salat und Aioli-Joghurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/griechisches-souvlaki-steak-vom-weiderind-6ac4f32db835e5174eb73d5c",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Mediterran",
+            "nutri-score-a",
+            "Healthy"
           ]
         },
         {
@@ -9498,8 +9539,8 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
@@ -11696,8 +11737,8 @@
           "label": "16. Januar 2027 bis 22. Januar 2027"
         }
       ],
-      "importedAt": "20. Dezember 2026",
-      "checkedAt": "2026-12-20T09:19:38.317Z",
+      "importedAt": "21. Dezember 2026",
+      "checkedAt": "2026-12-21T10:30:40.023Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W03",
