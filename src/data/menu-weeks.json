@@ -34,7 +34,7 @@
       "label": "23. Januar 2027 bis 29. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-23T09:56:00.456Z",
+  "generatedAt": "2026-12-24T10:17:57.598Z",
   "menus": {
     "2026-W50": {
       "week": "2026-W50",
@@ -74,8 +74,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -1951,8 +1951,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -3839,8 +3839,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -5389,12 +5389,12 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
-      "totalRecipes": 95,
+      "totalRecipes": 93,
       "recipes": [
         {
           "id": "6a9fdcee50d85bbd02ecc998",
@@ -5492,27 +5492,6 @@
             "Family",
             "High Protein",
             "regional-specialty"
-          ]
-        },
-        {
-          "id": "6a9fdd2350d85bbd02eccee1",
-          "title": "One Pot: Paccheri in Pesto-Creme-Soße",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R60_W39_DE_EXP3493-48main_high-8a7b85b1.jpg",
-          "alt": "Foto des Gerichts One Pot: Paccheri in Pesto-Creme-Soße.",
-          "intro": "mit Babyspinat, Karotte und Basilikum",
-          "sourceUrl": "https://www.hellofresh.de/recipes/one-pot-paccheri-in-pesto-creme-sosse-6a9fdd2350d85bbd02eccee1",
-          "features": [
-            "nutri-score-c",
-            "One-Pot-Gericht",
-            "Family",
-            "Mediterran",
-            "pasta-noodles",
-            "Extra schnell",
-            "Vegetarisch"
           ]
         },
         {
@@ -6072,28 +6051,6 @@
             "Vegetarisch",
             "Healthy",
             "regional-specialty"
-          ]
-        },
-        {
-          "id": "6a9fddc550d85bbd02ecd96c",
-          "title": "Frische Linguine mit Röst-Blumenkohl",
-          "diet": "Vegan",
-          "dietGroup": "vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R04_W06_DE_R35294-2_Main_high-02bb0dd3.jpg",
-          "alt": "Foto des Gerichts Frische Linguine mit Röst-Blumenkohl.",
-          "intro": "in scharfer Harissa-Tomatensoße mit Basilikum",
-          "sourceUrl": "https://www.hellofresh.de/recipes/frische-linguine-mit-rost-blumenkohl-6a9fddc550d85bbd02ecd96c",
-          "features": [
-            "Gesund genießen",
-            "ballaststoffreich",
-            "Mediterran",
-            "nutri-score-a",
-            "pasta-noodles",
-            "Kalorien im Blick",
-            "Vegan",
-            "Healthy"
           ]
         },
         {
@@ -7091,9 +7048,9 @@
           "dietGroup": "non-vegetarian",
           "time": "30 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R61367-1_W53_AU_R61367-1_main_high-bc699be1.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R1022_W53_AU_R61367-3_main_edited_high-a8126fe7.jpg",
           "alt": "Foto des Gerichts Pot Pie aus der Großen Halle.",
-          "intro": "mit saftigem Rind und Austernpilzen",
+          "intro": "mit saftigem Rindfleisch und Austernpilzen",
           "sourceUrl": "https://www.hellofresh.de/recipes/pot-pie-aus-der-grossen-halle-6abf8e71b9216c55eae4f724",
           "features": [
             "nutri-score-b",
@@ -7110,7 +7067,7 @@
           "dietGroup": "non-vegetarian",
           "time": "30 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R65_W53_DE_R61892-5_main_high-d7d79a38.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/Doc_Felix_Overlay_HF_Y26_R65_W53_DE_R61892-5_main_high-1-9dd9f024.png",
           "alt": "Foto des Gerichts Putenbrust mit Cajun-Bohnen und Grünkohl.",
           "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
           "sourceUrl": "https://www.hellofresh.de/recipes/putenbrust-mit-cajun-bohnen-und-grunkohl-6abfa205f35837d1c6c2cf7b",
@@ -7205,7 +7162,7 @@
           "dietGroup": "non-vegetarian",
           "time": "15 Minuten",
           "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R72_W53_DE_EXP62602-2_main_high-2e4d7f0d.jpg",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/Doc_Felix_Overlay_HF_Y26_R7722_W53_DE_EXP62602-SP-2-2_main_high-1-df511ffe.png",
           "alt": "Foto des Gerichts Schweinesteak mit BBQ-Bohnen und Coleslaw.",
           "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
           "sourceUrl": "https://www.hellofresh.de/recipes/schweinesteak-mit-bbq-bohnen-und-coleslaw-6abfa447f35837d1c6c2d067",
@@ -7391,12 +7348,12 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
-      "totalRecipes": 95,
+      "totalRecipes": 97,
       "recipes": [
         {
           "id": "6ac4f27cb89f8537d5ab96d5",
@@ -7942,6 +7899,29 @@
           ]
         },
         {
+          "id": "6ac4f2b3b89f8537d5ab9a80",
+          "title": "Hähnchen-Chana-Masala mit Blumenkohlreis",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "35 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R74_W01_DE_R62370-1_main_high-2cbf6635.jpg",
+          "alt": "Foto des Gerichts Hähnchen-Chana-Masala mit Blumenkohlreis.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchen-chana-masala-mit-blumenkohlreis-6ac4f2b3b89f8537d5ab9a80",
+          "features": [
+            "High Protein",
+            "nutri-score-a",
+            "dinner-bowls",
+            "South/SoutheastAsian",
+            "Kalorien im Blick",
+            "ballaststoffreich",
+            "Healthy",
+            "Neu",
+            "healthy-kickstart"
+          ]
+        },
+        {
           "id": "6ac4f2bab89f8537d5ab9b2e",
           "title": "Tacos mit mariniertem Hähnchengeschnetzeltem",
           "diet": "Nicht vegetarisch",
@@ -8022,27 +8002,6 @@
             "soup-stew",
             "Vegetarisch",
             "season-winter"
-          ]
-        },
-        {
-          "id": "6ac4f2c5b89f8537d5ab9bcd",
-          "title": "Sellerie-Apfel-Suppe mit Räuchertofu & Nüssen",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "35 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R86_W01_DE_R62592-4_main_high-6206d0c0.jpg",
-          "alt": "Foto des Gerichts Sellerie-Apfel-Suppe mit Räuchertofu & Nüssen.",
-          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
-          "sourceUrl": "https://www.hellofresh.de/recipes/sellerie-apfel-suppe-mit-rauchertofu-and-nussen-6ac4f2c5b89f8537d5ab9bcd",
-          "features": [
-            "nutri-score-b",
-            "Vegetarisch",
-            "High Protein",
-            "soup-stew",
-            "regional-specialty",
-            "Neu",
-            "healthy-kickstart"
           ]
         },
         {
@@ -8278,30 +8237,6 @@
           ]
         },
         {
-          "id": "6ac4f2e09df5191f3162d473",
-          "title": "Linsensalat mit Räuchertofu, Orange & Harissa",
-          "diet": "Vegetarisch",
-          "dietGroup": "vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R69_W01_DE_R62611-4_main_high-5848775d.jpg",
-          "alt": "Foto des Gerichts Linsensalat mit Räuchertofu, Orange & Harissa.",
-          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
-          "sourceUrl": "https://www.hellofresh.de/recipes/linsensalat-mit-rauchertofu-orange-and-harissa-6ac4f2e09df5191f3162d473",
-          "features": [
-            "Vegetarisch",
-            "dinner-bowls",
-            "Taste of Middle East",
-            "High Protein",
-            "ballaststoffreich",
-            "Kalorien im Blick",
-            "nutri-score-a",
-            "Healthy",
-            "Neu",
-            "healthy-kickstart"
-          ]
-        },
-        {
           "id": "6ac4f2e79df5191f3162d4e9",
           "title": "Melted Cheese Bacon Burger mit Weiderinderhack",
           "diet": "Nicht vegetarisch",
@@ -8357,6 +8292,28 @@
             "nutri-score-a",
             "Kalorien im Blick",
             "Healthy"
+          ]
+        },
+        {
+          "id": "6ac4f2e9b835e5174eb73864",
+          "title": "Hüftsteak vom Weiderind mit Rote Beete-Salat",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R68_W01_DE_R49386-7_main_high_main_edited_high-9ce04052.jpg",
+          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Rote Beete-Salat.",
+          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
+          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-rote-beete-salat-6ac4f2e9b835e5174eb73864",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Low Carb",
+            "nutri-score-a",
+            "Taste of Middle East",
+            "Healthy",
+            "healthy-kickstart"
           ]
         },
         {
@@ -8585,6 +8542,24 @@
             "Family",
             "regional-specialty",
             "10 Min. Vorbereitung"
+          ]
+        },
+        {
+          "id": "6ac4f305b835e5174eb73a80",
+          "title": "Skandinavischer Lachsteller",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R35_W47_DE_R58133-3_main_high-8320af9a.jpg",
+          "alt": "Foto des Gerichts Skandinavischer Lachsteller.",
+          "intro": "mit Dill-Kartoffeln und Apfel-Beete-Salat",
+          "sourceUrl": "https://www.hellofresh.de/recipes/skandinavischer-lachsteller-6ac4f305b835e5174eb73a80",
+          "features": [
+            "High Protein",
+            "classic-euro-dishes",
+            "classic-plates",
+            "nutri-score-b"
           ]
         },
         {
@@ -8936,6 +8911,26 @@
             "nutri-score-b",
             "regional-specialty",
             "Merchan-surcharge"
+          ]
+        },
+        {
+          "id": "6ac4f32db835e5174eb73d5c",
+          "title": "Griechisches Souvlaki-Steak vom Weiderind",
+          "diet": "Nicht vegetarisch",
+          "dietGroup": "non-vegetarian",
+          "time": "25 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R61_W01_DE_R38221-31_main_high-d3215aa4.jpg",
+          "alt": "Foto des Gerichts Griechisches Souvlaki-Steak vom Weiderind.",
+          "intro": "auf Bulgur, dazu Rote Beete-Salat und Aioli-Joghurt",
+          "sourceUrl": "https://www.hellofresh.de/recipes/griechisches-souvlaki-steak-vom-weiderind-6ac4f32db835e5174eb73d5c",
+          "features": [
+            "classic-plates",
+            "Gesund genießen",
+            "High Protein",
+            "Mediterran",
+            "nutri-score-a",
+            "Healthy"
           ]
         },
         {
@@ -9402,8 +9397,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
@@ -10181,15 +10176,15 @@
         },
         {
           "id": "6ac4f3b49df5191f3162e0ef",
-          "title": "Veganes Schawarma mit Couscous & Rotkohlsalat",
+          "title": "Veganes Schawarma mit Couscous und Rotkohlsalat",
           "diet": "Vegan",
           "dietGroup": "vegetarian",
           "time": "30 Minuten",
           "difficulty": "mittel",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF220401_R32_W21_DE_R3882-1_MB_Main_high-154f401f.jpg",
-          "alt": "Foto des Gerichts Veganes Schawarma mit Couscous & Rotkohlsalat.",
-          "intro": "Lass es Dir schmecken!",
-          "sourceUrl": "https://www.hellofresh.de/recipes/veganes-schawarma-mit-couscous-and-rotkohlsalat-6ac4f3b49df5191f3162e0ef",
+          "alt": "Foto des Gerichts Veganes Schawarma mit Couscous und Rotkohlsalat.",
+          "intro": "dazu eine fruchtige Tomatensoße",
+          "sourceUrl": "https://www.hellofresh.de/recipes/veganes-schawarma-mit-couscous-und-rotkohlsalat-6ac4f3b49df5191f3162e0ef",
           "features": [
             "classic-plates",
             "High Protein",
@@ -11604,8 +11599,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W03",
@@ -13862,8 +13857,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "23. Dezember 2026",
-      "checkedAt": "2026-12-23T09:55:52.075Z",
+      "importedAt": "24. Dezember 2026",
+      "checkedAt": "2026-12-24T10:17:47.623Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W04",
