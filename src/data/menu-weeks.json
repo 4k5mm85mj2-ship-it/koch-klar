@@ -34,7 +34,7 @@
       "label": "23. Januar 2027 bis 29. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-24T10:17:57.598Z",
+  "generatedAt": "2026-12-25T10:28:02.287Z",
   "menus": {
     "2026-W50": {
       "week": "2026-W50",
@@ -74,8 +74,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W50",
@@ -1951,8 +1951,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -3839,8 +3839,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -5389,12 +5389,12 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
-      "totalRecipes": 93,
+      "totalRecipes": 91,
       "recipes": [
         {
           "id": "6a9fdcee50d85bbd02ecc998",
@@ -5614,30 +5614,6 @@
             "Extra schnell",
             "Kalorien im Blick",
             "Healthy"
-          ]
-        },
-        {
-          "id": "6a9fdd63d83fec55e3ccd1ea",
-          "title": "Teriyaki Stir-Fry mit Tofu und Brokkoli",
-          "diet": "Vegan",
-          "dietGroup": "vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R23_W14_DE_EXP51244-3_RAN_HA_Main__Main_high-b6c1ec21.jpg",
-          "alt": "Foto des Gerichts Teriyaki Stir-Fry mit Tofu und Brokkoli.",
-          "intro": "Reis, Portobello und Sesamöl",
-          "sourceUrl": "https://www.hellofresh.de/recipes/teriyaki-stir-fry-mit-tofu-und-brokkoli-6a9fdd63d83fec55e3ccd1ea",
-          "features": [
-            "nutri-score-a",
-            "Gesund genießen",
-            "High Protein",
-            "noodle-stir-fry",
-            "pan-asian-plates",
-            "Extra schnell",
-            "Kalorien im Blick",
-            "Vegan",
-            "Healthy",
-            "global-collab-recipe"
           ]
         },
         {
@@ -7180,29 +7156,6 @@
           ]
         },
         {
-          "id": "6abfa515b9216c55eae4fb28",
-          "title": "Spicy Bibimbap mit Gochujang-Tofu & Brokkoli",
-          "diet": "Vegan",
-          "dietGroup": "vegetarian",
-          "time": "45 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R69_W53_DE_R44339-20_main_high-9bec9519.jpg",
-          "alt": "Foto des Gerichts Spicy Bibimbap mit Gochujang-Tofu & Brokkoli.",
-          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
-          "sourceUrl": "https://www.hellofresh.de/recipes/spicy-bibimbap-mit-gochujang-tofu-and-brokkoli-6abfa515b9216c55eae4fb28",
-          "features": [
-            "dinner-bowls",
-            "Gesund genießen",
-            "High Protein",
-            "nutri-score-b",
-            "pan-asian-plates",
-            "Kalorien im Blick",
-            "Vegan",
-            "Healthy",
-            "healthy-kickstart"
-          ]
-        },
-        {
           "id": "6abfa5bef35837d1c6c2d140",
           "title": "Harissa-Röstblumenkohl & Tofu auf Vollkornreis",
           "diet": "Vegetarisch",
@@ -7348,12 +7301,12 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
-      "totalRecipes": 97,
+      "totalRecipes": 94,
       "recipes": [
         {
           "id": "6ac4f27cb89f8537d5ab96d5",
@@ -8295,28 +8248,6 @@
           ]
         },
         {
-          "id": "6ac4f2e9b835e5174eb73864",
-          "title": "Hüftsteak vom Weiderind mit Rote Beete-Salat",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R68_W01_DE_R49386-7_main_high_main_edited_high-9ce04052.jpg",
-          "alt": "Foto des Gerichts Hüftsteak vom Weiderind mit Rote Beete-Salat.",
-          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
-          "sourceUrl": "https://www.hellofresh.de/recipes/huftsteak-vom-weiderind-mit-rote-beete-salat-6ac4f2e9b835e5174eb73864",
-          "features": [
-            "classic-plates",
-            "Gesund genießen",
-            "High Protein",
-            "Low Carb",
-            "nutri-score-a",
-            "Taste of Middle East",
-            "Healthy",
-            "healthy-kickstart"
-          ]
-        },
-        {
           "id": "6ac4f2ebb835e5174eb7389a",
           "title": "Sweet & sticky Tofu mit Erdnüssen",
           "diet": "Vegetarisch",
@@ -8542,24 +8473,6 @@
             "Family",
             "regional-specialty",
             "10 Min. Vorbereitung"
-          ]
-        },
-        {
-          "id": "6ac4f305b835e5174eb73a80",
-          "title": "Skandinavischer Lachsteller",
-          "diet": "Mit Fisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R35_W47_DE_R58133-3_main_high-8320af9a.jpg",
-          "alt": "Foto des Gerichts Skandinavischer Lachsteller.",
-          "intro": "mit Dill-Kartoffeln und Apfel-Beete-Salat",
-          "sourceUrl": "https://www.hellofresh.de/recipes/skandinavischer-lachsteller-6ac4f305b835e5174eb73a80",
-          "features": [
-            "High Protein",
-            "classic-euro-dishes",
-            "classic-plates",
-            "nutri-score-b"
           ]
         },
         {
@@ -8911,26 +8824,6 @@
             "nutri-score-b",
             "regional-specialty",
             "Merchan-surcharge"
-          ]
-        },
-        {
-          "id": "6ac4f32db835e5174eb73d5c",
-          "title": "Griechisches Souvlaki-Steak vom Weiderind",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "25 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R61_W01_DE_R38221-31_main_high-d3215aa4.jpg",
-          "alt": "Foto des Gerichts Griechisches Souvlaki-Steak vom Weiderind.",
-          "intro": "auf Bulgur, dazu Rote Beete-Salat und Aioli-Joghurt",
-          "sourceUrl": "https://www.hellofresh.de/recipes/griechisches-souvlaki-steak-vom-weiderind-6ac4f32db835e5174eb73d5c",
-          "features": [
-            "classic-plates",
-            "Gesund genießen",
-            "High Protein",
-            "Mediterran",
-            "nutri-score-a",
-            "Healthy"
           ]
         },
         {
@@ -9397,8 +9290,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
@@ -11599,8 +11492,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W03",
@@ -13857,8 +13750,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "24. Dezember 2026",
-      "checkedAt": "2026-12-24T10:17:47.623Z",
+      "importedAt": "25. Dezember 2026",
+      "checkedAt": "2026-12-25T10:27:51.540Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W04",
