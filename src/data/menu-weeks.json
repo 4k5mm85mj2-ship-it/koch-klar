@@ -30,7 +30,7 @@
       "label": "23. Januar 2027 bis 29. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-26T09:54:59.855Z",
+  "generatedAt": "2026-12-27T10:14:14.241Z",
   "menus": {
     "2026-W51": {
       "week": "2026-W51",
@@ -66,8 +66,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -1950,12 +1950,12 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
-      "totalRecipes": 77,
+      "totalRecipes": 80,
       "recipes": [
         {
           "id": "6a9fdcbe50d85bbd02ecc5d8",
@@ -2186,6 +2186,25 @@
           ]
         },
         {
+          "id": "6a9fdd03d83fec55e3ccca4c",
+          "title": "Gnocchi in Feta-Tomatensoße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "mittel",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R23_W05_DE_EXP4797-3_Mainhigh-53b46a94.jpg",
+          "alt": "Foto des Gerichts Gnocchi in Feta-Tomatensoße.",
+          "intro": "mit Pastinake und Basilikumtopping",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gnocchi-in-feta-tomatensosse-6a9fdd03d83fec55e3ccca4c",
+          "features": [
+            "nutri-score-c",
+            "Mediterran",
+            "pasta-noodles",
+            "Extra schnell",
+            "Vegetarisch"
+          ]
+        },
+        {
           "id": "6a9fdd07548a82de3e1ab3b6",
           "title": "Rindersteak auf Rigatoni in Kampot-Pfefferrahm",
           "diet": "Nicht vegetarisch",
@@ -2409,6 +2428,26 @@
             "ballaststoffreich",
             "Healthy",
             "one-pan"
+          ]
+        },
+        {
+          "id": "6a9fdd4b548a82de3e1ab9fd",
+          "title": "One Pot: Gnocchi-Grünkohl-Pfanne in Tomatensoße",
+          "diet": "Vegetarisch",
+          "dietGroup": "vegetarian",
+          "time": "20 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF221115_R30_W02_DE_EXP4187-1_KB_Main_high-9e10f4bd.jpg",
+          "alt": "Foto des Gerichts One Pot: Gnocchi-Grünkohl-Pfanne in Tomatensoße.",
+          "intro": "mit Baby-Grünkohl und Sonnenblumenkernen",
+          "sourceUrl": "https://www.hellofresh.de/recipes/one-pot-gnocchi-grunkohl-pfanne-in-tomatensosse-6a9fdd4b548a82de3e1ab9fd",
+          "features": [
+            "One-Pot-Gericht",
+            "Mediterran",
+            "nutri-score-c",
+            "pasta-noodles",
+            "Vegetarisch",
+            "Schnell"
           ]
         },
         {
@@ -3295,6 +3334,27 @@
           ]
         },
         {
+          "id": "6a9fdf20d83fec55e3ccf7d6",
+          "title": "Gnocchi in Tomatensoße mit Fischfilet",
+          "diet": "Mit Fisch",
+          "dietGroup": "non-vegetarian",
+          "time": "15 Minuten",
+          "difficulty": "einfach",
+          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R87_W37_DE_EXP29587-L-59051-7main_high-a1473251.jpg",
+          "alt": "Foto des Gerichts Gnocchi in Tomatensoße mit Fischfilet.",
+          "intro": "dazu frittierte Kapern",
+          "sourceUrl": "https://www.hellofresh.de/recipes/gnocchi-in-tomatensosse-mit-fischfilet-6a9fdf20d83fec55e3ccf7d6",
+          "features": [
+            "nutri-score-b",
+            "pasta-noodles",
+            "Kalorien im Blick",
+            "High Protein",
+            "Extra schnell",
+            "Healthy",
+            "Mediterran"
+          ]
+        },
+        {
           "id": "6a9fdf22548a82de3e1adb6b",
           "title": "Würzige Hähnchenbrust mit Limetten-Crema",
           "diet": "Nicht vegetarisch",
@@ -3556,8 +3616,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -5463,8 +5523,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
@@ -7448,8 +7508,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
@@ -9646,8 +9706,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W03",
@@ -11900,8 +11960,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "26. Dezember 2026",
-      "checkedAt": "2026-12-26T09:54:49.339Z",
+      "importedAt": "27. Dezember 2026",
+      "checkedAt": "2026-12-27T10:14:09.574Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W04",
