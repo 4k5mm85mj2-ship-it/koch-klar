@@ -30,7 +30,7 @@
       "label": "23. Januar 2027 bis 29. Januar 2027"
     }
   ],
-  "generatedAt": "2026-12-28T11:26:19.258Z",
+  "generatedAt": "2026-12-29T10:55:28.460Z",
   "menus": {
     "2026-W51": {
       "week": "2026-W51",
@@ -66,8 +66,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W51",
@@ -1950,8 +1950,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W52",
@@ -3637,8 +3637,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2026-W53",
@@ -5528,12 +5528,12 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W01",
-      "totalRecipes": 95,
+      "totalRecipes": 92,
       "recipes": [
         {
           "id": "6ac4f27cb89f8537d5ab96d5",
@@ -5681,15 +5681,15 @@
         },
         {
           "id": "6ac4f2869df5191f3162ceff",
-          "title": "Rinderhüftsteak mit Pflaumenketchup",
+          "title": "Rinderhüftsteak mit Aprikosenketchup",
           "diet": "Nicht vegetarisch",
           "dietGroup": "non-vegetarian",
           "time": "35 Minuten",
           "difficulty": "mittel",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R04_W01_DE_R3511-8_main_high-dc133412.jpg",
-          "alt": "Foto des Gerichts Rinderhüftsteak mit Pflaumenketchup.",
+          "alt": "Foto des Gerichts Rinderhüftsteak mit Aprikosenketchup.",
           "intro": "dazu Kartoffelspalten und grüner Salat",
-          "sourceUrl": "https://www.hellofresh.de/recipes/rinderhuftsteak-mit-pflaumenketchup-6ac4f2869df5191f3162ceff",
+          "sourceUrl": "https://www.hellofresh.de/recipes/rinderhuftsteak-mit-aprikosenketchup-6ac4f2869df5191f3162ceff",
           "features": [
             "Family",
             "High Protein",
@@ -5759,27 +5759,6 @@
             "pasta-noodles",
             "Schnell",
             "Vegetarisch"
-          ]
-        },
-        {
-          "id": "6ac4f298b835e5174eb73361",
-          "title": "Gnocchi in Bio-Rindfleisch-Bolognese",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y25_R15_W42_DE_EXP18498-9_Main_GC_high-70136710.jpg",
-          "alt": "Foto des Gerichts Gnocchi in Bio-Rindfleisch-Bolognese.",
-          "intro": "mit vorgeschnittenem Karotten-Lauch-Mix und Basilikum",
-          "sourceUrl": "https://www.hellofresh.de/recipes/gnocchi-in-bio-rindfleisch-bolognese-6ac4f298b835e5174eb73361",
-          "features": [
-            "nutri-score-c",
-            "Family",
-            "Mediterran",
-            "organic",
-            "pasta-noodles",
-            "Extra schnell",
-            "Merchan-surcharge"
           ]
         },
         {
@@ -6058,29 +6037,6 @@
             "North American",
             "Kalorien im Blick",
             "High Protein"
-          ]
-        },
-        {
-          "id": "6ac4f2b3b89f8537d5ab9a80",
-          "title": "Hähnchen-Chana-Masala mit Blumenkohlreis",
-          "diet": "Nicht vegetarisch",
-          "dietGroup": "non-vegetarian",
-          "time": "35 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R74_W01_DE_R62370-1_main_high-2cbf6635.jpg",
-          "alt": "Foto des Gerichts Hähnchen-Chana-Masala mit Blumenkohlreis.",
-          "intro": "Mit Doc Felix kreiert: So gut schmeckt echte Nährstoff-Power",
-          "sourceUrl": "https://www.hellofresh.de/recipes/hahnchen-chana-masala-mit-blumenkohlreis-6ac4f2b3b89f8537d5ab9a80",
-          "features": [
-            "High Protein",
-            "nutri-score-a",
-            "dinner-bowls",
-            "South/SoutheastAsian",
-            "Kalorien im Blick",
-            "ballaststoffreich",
-            "Healthy",
-            "Neu",
-            "healthy-kickstart"
           ]
         },
         {
@@ -7415,27 +7371,6 @@
           ]
         },
         {
-          "id": "6ae0bf44444e7a7ab4bd8163",
-          "title": "Chimichurri Garnelen mit Piri Piri",
-          "diet": "Mit Fisch",
-          "dietGroup": "non-vegetarian",
-          "time": "15 Minuten",
-          "difficulty": "einfach",
-          "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R32_W11_NL_Q53541-3_Main_high-3640496a.jpg",
-          "alt": "Foto des Gerichts Chimichurri Garnelen mit Piri Piri.",
-          "intro": "dazu Zucchini und Paprika auf Reis",
-          "sourceUrl": "https://www.hellofresh.de/recipes/chimichurri-garnelen-mit-piri-piri-6ae0bf44444e7a7ab4bd8163",
-          "features": [
-            "Kalorien im Blick",
-            "Extra schnell",
-            "latin-american-faves",
-            "classic-plates",
-            "nutri-score-b",
-            "Healthy",
-            "Neu"
-          ]
-        },
-        {
           "id": "6ae0bffa260107c454de25a7",
           "title": "Tex-Mex-Teller mit veganen Filetstücken",
           "diet": "Vegan",
@@ -7534,8 +7469,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W02",
@@ -9579,15 +9514,15 @@
         },
         {
           "id": "6ac4f535b89f8537d5abc7c1",
-          "title": "Bifteki mit Feta, Karotten und Babyspinat",
+          "title": "Bifteki mit Feta auf Orzo und Karotten",
           "diet": "Nicht vegetarisch",
           "dietGroup": "non-vegetarian",
           "time": "25 Minuten",
           "difficulty": "einfach",
           "image": "https://media.hellofresh.com/q_80%2Cw_1200%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y27_R103_W02_DE_EXP3098-44_main_high-b46369bb.jpg",
-          "alt": "Foto des Gerichts Bifteki mit Feta, Karotten und Babyspinat.",
+          "alt": "Foto des Gerichts Bifteki mit Feta auf Orzo und Karotten.",
           "intro": "Zubereitung in Airfryer oder Pfanne",
-          "sourceUrl": "https://www.hellofresh.de/recipes/bifteki-mit-feta-karotten-und-babyspinat-6ac4f535b89f8537d5abc7c1",
+          "sourceUrl": "https://www.hellofresh.de/recipes/bifteki-mit-feta-auf-orzo-und-karotten-6ac4f535b89f8537d5abc7c1",
           "features": [
             "nutri-score-c",
             "Air Fryer Friendly",
@@ -9732,8 +9667,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W03",
@@ -11986,8 +11921,8 @@
           "label": "23. Januar 2027 bis 29. Januar 2027"
         }
       ],
-      "importedAt": "28. Dezember 2026",
-      "checkedAt": "2026-12-28T11:26:08.164Z",
+      "importedAt": "29. Dezember 2026",
+      "checkedAt": "2026-12-29T10:55:20.824Z",
       "dataStatus": "live",
       "sourceName": "HelloFresh Deutschland",
       "sourceUrl": "https://www.hellofresh.de/menus/2027-W04",
