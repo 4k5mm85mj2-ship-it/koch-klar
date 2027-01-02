@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2027-01-01T11:00:31.404Z",
-  "expected": 783,
-  "saved": 783,
+  "generatedAt": "2027-01-02T10:19:34.790Z",
+  "expected": 690,
+  "saved": 690,
   "failures": [],
   "availableWeeks": [
-    "2026-W51",
     "2026-W52",
     "2026-W53",
     "2027-W01",
